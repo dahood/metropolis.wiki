@@ -8,7 +8,8 @@
 # ECMA Script / JavaScript
 
 * Install ESlint: `npm install -g eslint`
-* ESLint Command: `eslint -c metropolis\CollectionTools\eslint\.eslintrc.json -o .\output-eslint.csv -f checkstyle src\folder`
+* ESLint Command: 
+`eslint -c metropolis\CollectionTools\eslint\.eslintrc.json -o .\output-eslint.csv -f checkstyle src\folder`
 * Install SLOC: `npm install -g sloc`
 * SLOC Command: `sloc -d -f csv src/folder -> output-sloc.csv`
 
