@@ -7,7 +7,9 @@
 
 # ECMA Script / JavaScript
 
+* Install ESlint: `npm install -g eslint`
 * ESLint Command:
+* Install SLOC: `npm install -g sloc`
 * SLOC Command: `sloc -d -f csv src/folder -> output-sloc.csv`
 
 
