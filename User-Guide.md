@@ -1,15 +1,15 @@
 # Java Metrics
 
-Checkstyle command:
+Checkstyle Setup: First make sure to download and install checkstyle-all-jar.jar into your CLASSPATH
+Checkstyle command:`java com.puppycrawl.tools.checkstyle.Main -c metropolis_checkstyle_metrics.xml -f xml -o metropolis_import.xml src/folder`
 
 
 
 # ECMA Script / JavaScript
 
-ESLint
+ESLint Command:
 
-SLOC
-`sloc -d -f csv src/folder -> output-sloc.csv`
+SLOC Command: `sloc -d -f csv src/folder -> output-sloc.csv`
 
 
 # .NET (C#)
