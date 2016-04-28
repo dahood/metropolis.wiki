@@ -1,28 +1,14 @@
-1. Collect Metrics
-* ECMA Script / JavaScript
+# Java Metrics
 
-```
-#!sh
-sloc -d -f csv src/folder -> output-sloc.csv
-```
+Checkstyle command:
 
-* checkstyle
 
-1. First make sure to download and install checkstyle-all-jar.jar into your CLASSPATH
-2. Run Checkstyle command below:
+# ECMA Script / JavaScript
 
-```
-#!sh
+ESLint
 
-java com.puppycrawl.tools.checkstyle.Main -c metropolis_checkstyle_metrics.xml -f xml -o metropolis_import.xml src/folder
-```
-3. Import metropolis_import.xml into Metropolis
+SLOC
 
-* Eclipse + metrics2 plugin (http://metrics2.sourceforge.net/) - ideally wrap metrics2 JAR into a command line utility or directly into metropolis
+# .NET (C#)
 
-* IntelliJ?
-
-* C# Metrics - Visual Studio Metrics
-
-2. Navigate City, layouts... etc
-3. Enrich dataset (need logs to find duplicates)
+Run VS Metrics from Studio (possibly run from command line)
