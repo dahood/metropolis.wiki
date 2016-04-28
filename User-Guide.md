@@ -1,5 +1,10 @@
 1. Collect Metrics
-* Java Metrics - 
+* ECMA Script / JavaScript
+
+```
+#!sh
+sloc -d -f csv src/folder -> output-sloc.csv
+```
 
 * checkstyle
 
