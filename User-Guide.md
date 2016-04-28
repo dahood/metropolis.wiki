@@ -1,4 +1,4 @@
-# Java Metrics
+# Java
 
 * Checkstyle Setup: First make sure to download and install checkstyle-all-jar.jar into your CLASSPATH
 * Checkstyle command:
@@ -7,7 +7,7 @@
 
 
 
-# ECMA Script / JavaScript
+# ECMA Script & JavaScript
 
 * Install ESlint: `npm install -g eslint`
 * ESLint Command: 
