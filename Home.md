@@ -9,3 +9,6 @@ If you are interested in how to use metropolis we encourage you to look through 
 
 # Developer Guide
 For Developers wanting to extend or contribute to Metropolis please read the [Developer's Guide](https://github.com/dahood/metropolis/wiki/Developers-Guide). Most of the focus right now is on developing extensive parsers to help collect metrics, but there is work actively going on in visualization as well.
+
+# Thank You
+Last, but not least [Thank you](https://github.com/dahood/metropolis/wiki/Thank-You) for all the support in building this tool.
