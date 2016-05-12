@@ -12,7 +12,9 @@ Run Gulp
 ## Visual Studio Installer
 
 `gulp dist`
+
 `npm version patch` (or minor or major if it's a big release)`
+
 `npm publish`
 
 
