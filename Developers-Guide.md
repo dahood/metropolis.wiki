@@ -12,7 +12,7 @@ Run Gulp
 ## Node Package Manager (npm) Build & Installation Instructions
 
 1. `$ gulp dist`
-1. `$ npm version patch` (or minor or major if it's a big release)`
+1. `$ npm version patch` (or minor or major if it's a big release)
 1. `$ npm publish`
 
 **note: must be jmccracken since I don't want to pay $14/month (what ever happened to open source?)
