@@ -9,7 +9,7 @@ Run Gulp
 `$ gulp`
 
 
-## Visual Studio Installer
+## Node Package Manager (npm) Build & Installation Instructions
 
 `gulp dist`
 
@@ -17,6 +17,7 @@ Run Gulp
 
 `npm publish`
 
+**note: must be jmccracken since I don't want to pay $14/month (what ever happened to open source?)
 
 ## Components
 
