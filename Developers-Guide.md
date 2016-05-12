@@ -8,7 +8,6 @@ Run Gulp
 
 `$ gulp`
 
-
 ## Release & Publish Instructions
 
 1. `$ gulp dist`
@@ -16,7 +15,7 @@ Run Gulp
 1. `$ npm publish`
 1. Make sure you didn't screw anything up by visiting https://www.npmjs.com/package/metropolis-core
 
-__note: must be jmccracken since I don't want to pay $14/month (what ever happened to open source?)
+_note: must be jmccracken since I don't want to pay 4/month (what ever happened to open source?)_
 
 
 
