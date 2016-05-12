@@ -9,7 +9,7 @@ Run Gulp
 `$ gulp`
 
 
-## Node Package Manager (npm) Build & Installation Instructions
+## Release & Publish Instructions
 
 1. `$ gulp dist`
 1. `$ npm version patch` (or minor or major if it's a big release)
