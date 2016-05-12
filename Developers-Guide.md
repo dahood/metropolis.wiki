@@ -11,7 +11,7 @@ Run Gulp
 ## Release & Publish Instructions
 
 1. `$ gulp dist`
-1. `$ npm version patch` (or minor or major if it's a big release)
+1. `$ npm version patch -m "notes about release"` (or minor or major if it's a big release)
 1. `$ npm publish`
 1. Make sure you didn't screw anything up by visiting https://www.npmjs.com/package/metropolis-core
 
