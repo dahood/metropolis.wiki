@@ -25,5 +25,5 @@
 Option 2) Run Metrics.exe after installing Visual Studio Metrics Powertools
 
 1. Install [Metrics Powertool](https://www.microsoft.com/en-us/download/details.aspx?id=48213)
-1. `$ cd C:\Program Files (x86)\Microsoft Visual Studio 14.0\Team Tools\Static Analysis Tools\FxCop>`
+1. `$ cd C:\Program Files (x86)\Microsoft Visual Studio 14.0\Team Tools\Static Analysis Tools\FxCop`
 1. `$ metrics.exe /f:somefile.dll,someotherfile.dll /o:metrics_metropolis_output.xml`
