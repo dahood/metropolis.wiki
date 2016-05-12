@@ -11,7 +11,9 @@ Run Gulp
 
 ## Visual Studio Installer
 
-For the installer to work you need the Visual Studio Extension for 2015 installers - https://visualstudiogallery.msdn.microsoft.com/f1cc3f3e-c300-40a7-8797-c509fb8933b9
+`gulp dist`
+`npm version patch` (or minor or major if it's a big release)`
+`npm publish`
 
 
 ## Components
