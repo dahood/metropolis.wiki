@@ -20,4 +20,8 @@
 
 # .NET (C#)
 
-Run VS Metrics from Studio (possibly run from command line)
+Option 1) Run VS Metrics from Studio and save as Excel, then save the data as CSV
+Option 2) Run Metrics.exe after installing Visual Studio Metrics Powertools
+`$ cd C:\Program Files (x86)\Microsoft Visual Studio 14.0\Team Tools\Static Analysis Tools\FxCop>`
+
+`$ metrics.exe /f:somefile.dll,someotherfile.dll /o:metrics_metropolis_output.xml`
