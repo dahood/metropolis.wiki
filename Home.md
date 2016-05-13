@@ -6,7 +6,7 @@ Metropolis is in beta. You can see the latest here on github or pull the most st
 
 NPM Hosting page [https://www.npmjs.com/package/metropolis-core](https://www.npmjs.com/package/metropolis-core)
 
-If you find an issue please report [issues here](https://github.com/dahood/metropolis/wiki/issues).
+If you find an issue please report [issues here](https://github.com/dahood/metropolis/issues).
 
 # User Guide
 If you are interested in how to use metropolis we encourage you to look through the [User Guide](https://github.com/dahood/metropolis/wiki/User-Guide)
