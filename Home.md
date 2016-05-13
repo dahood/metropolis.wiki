@@ -3,7 +3,10 @@ Metropolis is a code visualization aid to help in review and analysis. It create
 
 # Current Version
 Metropolis is in beta. You can see the latest here on github or pull the most stable branch off npm.
-If you find an issue please report it to our github issues page.
+
+NPM Hosting page [https://www.npmjs.com/package/metropolis-core](https://www.npmjs.com/package/metropolis-core)
+
+If you find an issue please report [issues here])(https://github.com/dahood/metropolis/wiki/issues).
 
 # User Guide
 If you are interested in how to use metropolis we encourage you to look through the [User Guide](https://github.com/dahood/metropolis/wiki/User-Guide)
