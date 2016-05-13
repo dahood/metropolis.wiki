@@ -9,8 +9,8 @@ Run Gulp
 `$ gulp`
 
 ## Release & Publish Instructions
-
 1. `$ gulp dist`
+1. Test your package by using the `npm install . -g` and `npm uninstall . -g` to test the whole install and uninstall
 1. `$ npm version patch -m "notes about release"` (or minor or major if it's a big release)
 1. `$ npm publish`
 1. Make sure you didn't screw anything up by visiting https://www.npmjs.com/package/metropolis-core
