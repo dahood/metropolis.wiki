@@ -1,4 +1,22 @@
-# Java
+# Welcome to Metropolis
+
+Thank you for trying out metropolis, we are actively developing it to improve the experience. Please feel free to post any feedback to our github issues page.
+
+To get started watch this video: YouTube.com/awesome-greg
+
+Visualizations are a three step process:
+
+1. Collect Data
+2. Analyze Data (e.g. toxicity calculation)
+3. Visualize it (e.g. city layout, squared layout, code quality radar, ...)
+
+# Collection Data
+
+This tends to be the hardest and least valuable part of the producing codebase visualizations. We have to use a variety of open source tools and write parsers to import the data into Metropolis. Once that is complete we can then run analyzers (e.g. Java Toxicity Score) to enrich the dataset.
+
+You can use the the Gather Analysis Wizard (aka metro-bot) to simplify the process considerably. 
+
+## Java
 
 * Checkstyle Setup: First make sure to download and install checkstyle-all-jar.jar into your CLASSPATH
 * Checkstyle command:
@@ -7,7 +25,7 @@
 
 
 
-# ECMA Script & JavaScript
+## ECMA Script & JavaScript
 
 * Install ESlint: `npm install -g eslint`
 * ESLint Command: 
@@ -18,7 +36,7 @@
 * SLOC Command: `sloc -d -f csv src/folder -> output-sloc.csv`
 
 
-# .NET (C#)
+## .NET (C#)
 
 **Option 1) Run VS Metrics from Studio and save as Excel, then save the data as CSV**
 
