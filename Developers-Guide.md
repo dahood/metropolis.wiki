@@ -16,9 +16,7 @@ To create a new release use master branch (currently that is all that exists, bu
 1. `$ npm publish`
 1. Make sure you didn't screw anything up by visiting https://www.npmjs.com/package/metropolis-core
 
-_note: must be jmccracken since I don't want to pay $14/month 
-
-(what ever happened to open source?)_
+_note: must be jmccracken since I don't want to pay $14/month_
 
 
 # How to Extend Metropolis
