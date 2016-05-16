@@ -1,7 +1,9 @@
 # What is Metropolis?
 Metropolis is a code visualization aid to help in review and analysis. It creates 3D representations of modules of code and builds a cityscape to help reviewers pin point areas of interest. It provides a 3D treemap which uses static code metrics, source control data, and other user data to pin point hotspots in the codebase that warrant more investigation (e.g. cyclomatic complexity, lines of code, number of touches in source control, etc).
 
-![Example](https://raw.githubusercontent.com/dahood/metropolis/master/example-metropolis.png)
+### Example - Hibernate
+![Cityscape of Hibernate](https://raw.githubusercontent.com/dahood/metropolis/master/example-metropolis.png)
+Hibernate has over 330,000 lines of code and an average toxicity of 1.335. You can see some areas are very good, but given the size and complexity of this project there are areas of concern highlighted in red. Using Metropolis's code inspector you can view these classes to review this code.
 
 # Current Version
 Metropolis is in beta. You can see the latest here on github or pull the most stable branch off npm.
