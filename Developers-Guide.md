@@ -1,12 +1,12 @@
 # Setup Build with Gulp
 
-Run npm from source
-
-`$ npm install .`
-
 Install Gulp CLI
 
 `$ npm install -g gulp-cli`
+
+Run npm from source
+
+`$ npm install .`
 
 Run Gulp
 
