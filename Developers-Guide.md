@@ -1,4 +1,4 @@
-## Setup Build with Gulp
+# Setup Build with Gulp
 
 Run npm from source
 
@@ -12,7 +12,7 @@ Run Gulp
 
 `$ gulp`
 
-## Release & Publish Instructions
+# Release & Publish Instructions
 1. `$ gulp dist`
 1. Test your package by using the `npm install . -g` and `npm uninstall . -g` to test the whole install and uninstall
 1. `$ npm version patch -m "notes about release"` (or minor or major if it's a big release)
@@ -22,9 +22,9 @@ Run Gulp
 _note: must be jmccracken since I don't want to pay $14/month (what ever happened to open source?)_
 
 
-## How to Extend Metropolis
+# How to Extend Metropolis
 
-# Adding a parser of a new metric tool 
+## Adding a parser of a new metric tool 
 
 Example - cpd - copy paste detector in apache pmp. You would do the following:
 
@@ -32,7 +32,7 @@ Example - cpd - copy paste detector in apache pmp. You would do the following:
 1. Include any collection metrics specific settings in `src\Metropolis.Api\CollectionSettings`. Don't forget to set the visual studio setting in the project on the file to type Content so it will come along with metropolis when it is installed for users. Look at `.eslintrc.json` and `metropolis_checkstyle_metrics.xml` as examples of this.
 1. To automate parsing extend **IMetricsCommand** and include nodejs dependency in `package.json`. If no nodejs package exists either create it independently of metropolis, or include the binary
 
-# Creating an Analyzer
+## Creating an Analyzer
 
 Example - your own toxicity score. You would do the following:
 
@@ -42,7 +42,9 @@ Example - your own toxicity score. You would do the following:
 
 
 
-## Components
+# Architecture Components
+
+This is still changing, but here we go anyway...
 
 There are 4 components to Metropolis:
 
