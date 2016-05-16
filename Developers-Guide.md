@@ -22,6 +22,12 @@ Run Gulp
 _note: must be jmccracken since I don't want to pay $14/month (what ever happened to open source?)_
 
 
+## How to Extend Metropolis
+
+Adding a parser of a new metric tool (e.g. cpd - copy paste detector in apache pmp):
+
+1. Extend IParse (e.g. `ICPDParser`)
+1. To Automate parsing extend `IMetricsCommand` and ideally include nodejs dependency in `package.json`
 
 ## Components
 
