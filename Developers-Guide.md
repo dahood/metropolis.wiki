@@ -21,7 +21,7 @@ _note: must be jmccracken since I don't want to pay $14/month_
 
 # How to Extend Metropolis
 
-## Adding a parser of a new metric tool 
+### Adding a parser of a new metric tool 
 
 Example - cpd - copy paste detector in apache pmp. You would do the following:
 
@@ -29,7 +29,7 @@ Example - cpd - copy paste detector in apache pmp. You would do the following:
 1. Include any collection metrics specific settings in `src\Metropolis.Api\CollectionSettings`. Don't forget to set the visual studio setting in the project on the file to type Content so it will come along with metropolis when it is installed for users. Look at `.eslintrc.json` and `metropolis_checkstyle_metrics.xml` as examples of this.
 1. To automate parsing extend **IMetricsCommand** and include nodejs dependency in `package.json`. If no nodejs package exists either create it independently of metropolis, or include the binary in `src\Metropolis.Api\CollectionTools` just like we did with checkstyle.jar
 
-## Creating an Analyzer
+### Creating an Analyzer
 
 Example - your own toxicity score. You would do the following:
 
