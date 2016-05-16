@@ -6,7 +6,7 @@ Run npm from source
 
 Install Gulp CLI
 
-`$ npm install --global gulp-cli`
+`$ npm install -g gulp-cli`
 
 Run Gulp
 
