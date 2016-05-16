@@ -13,6 +13,11 @@ Run Gulp
 `$ gulp`
 
 # Release & Publish Instructions
+
+Latest release is at https://www.npmjs.com/package/metropolis-core
+
+To create a new release use master branch (currently that is all that exists, but eventually there will be a develop branch)
+
 1. `$ gulp dist`
 1. Test your package by using the `npm install . -g` and `npm uninstall . -g` to test the whole install and uninstall
 1. `$ npm version patch -m "notes about release"` (or minor or major if it's a big release)
