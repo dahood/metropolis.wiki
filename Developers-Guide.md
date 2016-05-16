@@ -27,7 +27,7 @@ _note: must be jmccracken since I don't want to pay $14/month (what ever happene
 Adding a parser of a new metric tool (e.g. cpd - copy paste detector in apache pmp):
 
 1. Extend **IClassParser** (e.g. `ICPDParser`)
-1. Include any collection metrics specific settings in `src\Metropolis.Api\CollectionSettings`. Be set the visual studio setting on the file to type Content so it will come along with metropolis when it is installed for users.
+1. Include any collection metrics specific settings in `src\Metropolis.Api\CollectionSettings`. Don't forget to set the visual studio setting in the project on the file to type Content so it will come along with metropolis when it is installed for users. Look at `.eslintrc.json` and `metropolis_checkstyle_metrics.xml` as examples of this.
 1. To automate parsing extend **IMetricsCommand** and include nodejs dependency in `package.json`. If no nodejs package exists either create it independently of metropolis, or include the binary
 
 ## Components
