@@ -31,7 +31,10 @@ Example - cpd - copy paste detector in apache pmp. You would do the following:
 
 To automate the parsing (highly recommended  since this is a pain to force users to do):
 
-1. Extend **IMetricsCommand** and include nodejs dependency in `package.json`. 
+1. Extend **IMetricsCommand** 
+1. You can consider instead using **BaseMetricsCommand** and overriding it.
+1. If you use **BaseMetricsCommand** create a constructor that sets useNodePath to true if you are leveraging a nodejs package, otherwise set it to false choose your own adventure (e.g. java checksytle, cpd, etc).
+1. include nodejs dependency in `package.json`. 
 1. If no nodejs package exists either create it independently of metropolis, or....
 1. Include the binary in `src\Metropolis.Api\CollectionTools` just like we did with checkstyle.jar
 1. Modify 'metro-install.ps1' and 'metro-uninstall.ps1' to include any variables/classpaths/etc
