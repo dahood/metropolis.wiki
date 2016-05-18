@@ -8,7 +8,7 @@ Hibernate has over 330,000 lines of code and an average toxicity of 1.335. You c
 
 ### What are Code Visualization and How can I use them?
 
-Read through the [Codebase Analysis Primer|Code-Analysis-Primer] to understand more about code quality measures and how they can be used on software development teams to improve maintainability of the code.
+Read through the [[Codebase Analysis Primer|Code-Analysis-Primer]] to understand more about code quality measures and how they can be used on software development teams to improve maintainability of the code.
 
 ## Current Version
 Metropolis is in beta. You can see the latest here on github or pull the most stable branch off npm.
