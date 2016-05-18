@@ -15,7 +15,7 @@ You can also check out the [[Beginner's Guide]].
 ## Current Version
 Metropolis is in beta. You can see the latest here on github or pull the most stable branch off npm.
 
-NPM package: [https://www.npmjs.com/package/metropolis-core](https://www.npmjs.com/package/metropolis-core)
+NPM package: [https://www.npmjs.com/package/metropolis](https://www.npmjs.com/package/metropolis)
 
 If you find an issue please report [issues here](https://github.com/dahood/metropolis/issues).
 
