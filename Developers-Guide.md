@@ -7,7 +7,8 @@
 
 # Release & Publish Instructions
 
-Latest release is at https://www.npmjs.com/package/metropolis-core
+**Latest release is at https://www.npmjs.com/package/metropolis**
+Deprecated npm package: https://www.npmjs.com/package/metropolis-core (do NOT USE!!!)
 
 To create a new release use master branch (currently that is all that exists, but eventually there will be a develop branch)
 
