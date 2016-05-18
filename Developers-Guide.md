@@ -31,12 +31,12 @@ Example - cpd - copy paste detector in apache pmp. You would do the following:
 
 To automate the parsing (highly recommended  since this is a pain to force users to do):
 
-1. Extend **ICollectionStep** - automation step (or steps if composite like with JavaScript) that runs external parsers and analyzers like PuppyCrawler's Java Checkstyles 
-1. Any settings files (like `.eslintrc.json` or `metropolis_checkstyle_metrics.xml` should be included in the solution under `src\Metropolis.Api\CollectionSettings` and ensure it is copied as type "Content" and "Always Copy" in visual studio project file.
+1. Extend **ICollectionStep** - automation step (or steps if composite like with JavaScript) that runs external parsers and analyzers like PuppyCrawler's Java Checkstyles in `src\Metropolis.Api\Collection\Steps`
+1. Any settings files (like `.eslintrc.json` or `metropolis_checkstyle_metrics.xml` should be included in the solution under `src\Metropolis.Api\Collection\Settings` and ensure it is copied as type "Content" and "Always Copy" in visual studio project file.
 1. You can consider instead using the base class **BaseCollectionStep** and overriding it. If you have a multi step process (e.g. Eslint and Sloc results for ECMA Script) then use **CompositeCollectionStep**
 1. If you use **BaseCollectionStep** create a constructor that sets useNodePath to true if you are leveraging a nodejs package, otherwise set it to false choose your own adventure (e.g. java checksytle, cpd, etc).
 1. include nodejs dependency in `package.json` or...
-1. If no nodejs package exists either create include the binary in `src\Metropolis.Api\CollectionTools` just like we did with checkstyle.jar
+1. If no nodejs package exists either create include the binary in `src\Metropolis.Api\Collection\Bin` just like we did with checkstyle.jar
 
 ### Creating a CodeBase Analyzer
 
