@@ -10,15 +10,14 @@ Hibernate has over 330,000 lines of code and an average toxicity of 1.335. You c
 
 Read through the [[Codebase Analysis Primer|Code-Analysis-Primer]] to understand more about code quality measures and how they can be used on software development teams to improve maintainability of the code.
 
+You can also check out the [[Beginner's Guide]].
+
 ## Current Version
 Metropolis is in beta. You can see the latest here on github or pull the most stable branch off npm.
 
 NPM package: [https://www.npmjs.com/package/metropolis-core](https://www.npmjs.com/package/metropolis-core)
 
 If you find an issue please report [issues here](https://github.com/dahood/metropolis/issues).
-
-## User Guide
-If you are interested in how to use metropolis we encourage you to look through the [[User Guide|User-Guide]]
 
 ## Developer Guide
 For Developers wanting to extend or contribute to Metropolis please read the [[Developer's Guide|Developers-Guide]]. Most of the focus right now is on developing extensive parsers to help collect metrics, but there is work actively going on in visualization as well.
