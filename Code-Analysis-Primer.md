@@ -1,4 +1,4 @@
-WORK IN PROGRESS - This is a primer on some basis of code analysis, there is a lot written about this over the years and a proper bibliography is probably due for more depth than we can ever hope to complete on a simple wiki. Please take a look at the [[Furthur Reading]] page for an extended bibliography.
+WORK IN PROGRESS - This is a primer on some basis of code analysis, there is a lot written about this over the years and a proper bibliography is probably due for more depth than we can ever hope to complete on a simple wiki. Please take a look at the [[Further Reading]] page for an extended bibliography.
 
 # What is code health?
 
