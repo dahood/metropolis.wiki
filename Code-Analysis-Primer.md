@@ -1,3 +1,5 @@
+WORK IN PROGRESS - This is a primer on some basis of code analysis, there is a lot written about this over the years and a proper bibliography is probably due for more depth than we can ever hope to complete on a simple wiki.
+
 # What is code health?
 
 If your code is easy to maintain and extend it is healthy. If it's hard to extend and things seem to be breaking a lot you might have some very unhealthy, or toxic, code. We use measures to indicate health and measure how much of the potentially bad code there is in the system.
