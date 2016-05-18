@@ -20,4 +20,6 @@ If you are interested in how to use metropolis we encourage you to look through 
 For Developers wanting to extend or contribute to Metropolis please read the [[Developer's Guide|Developers-Guide]]. Most of the focus right now is on developing extensive parsers to help collect metrics, but there is work actively going on in visualization as well.
 
 # Thank You
-Last, but not least [[Thank you|Thank-You]] for all the support in building this tool.
+Last, but not least thank you to all the users and contributors. Metropolis wouldn't be possible without the support of a number of contributors. Thank you [JetBrains](https://www.jetbrains.com/) for supporting us with licenses for ReSharper, IntelliJ IDEA, and TeamCity agents!
+
+![JetBrains Software Logo](http://resources.jetbrains.com/assets/media/open-graph/jetbrains_250x250.png)
