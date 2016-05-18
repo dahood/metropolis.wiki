@@ -26,18 +26,17 @@ _note: must be jmccracken since I don't want to pay $14/month_
 
 Example - cpd - copy paste detector in apache pmp. You would do the following:
 
-1. Extend **IClassParser** (e.g. `ICPDParser`)
+1. Extend **IInstanceReader** (e.g. `ICPDReader`) - main responsibility of a reader is to parse out the metrics from the metrics results
 1. Include any collection metrics specific settings in `src\Metropolis.Api\CollectionSettings`. Don't forget to set the visual studio setting in the project on the file to type Content so it will come along with metropolis when it is installed for users. Look at `.eslintrc.json` and `metropolis_checkstyle_metrics.xml` as examples of this.
 
 To automate the parsing (highly recommended  since this is a pain to force users to do):
 
-1. Extend **IMetricsCommand** 
-1. You can consider instead using **BaseMetricsCommand** and overriding it.
-1. If you use **BaseMetricsCommand** create a constructor that sets useNodePath to true if you are leveraging a nodejs package, otherwise set it to false choose your own adventure (e.g. java checksytle, cpd, etc).
+1. Extend **ICollectionStep** - automation step (or steps if composite like with JavaScript) that runs external parsers and analyzers like PuppyCrawler's Java Checkstyles 
+1. You can consider instead using **BaseICollectionStep** and overriding it.
+1. If you use **BaseICollectionStep** create a constructor that sets useNodePath to true if you are leveraging a nodejs package, otherwise set it to false choose your own adventure (e.g. java checksytle, cpd, etc).
 1. include nodejs dependency in `package.json`. 
 1. If no nodejs package exists either create it independently of metropolis, or....
 1. Include the binary in `src\Metropolis.Api\CollectionTools` just like we did with checkstyle.jar
-1. Modify 'metro-install.ps1' and 'metro-uninstall.ps1' to include any variables/classpaths/etc
 
 ### Creating an Analyzer
 
