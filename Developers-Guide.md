@@ -38,7 +38,7 @@ To automate the parsing (highly recommended  since this is a pain to force users
 1. include nodejs dependency in `package.json` or...
 1. If no nodejs package exists either create include the binary in `src\Metropolis.Api\CollectionTools` just like we did with checkstyle.jar
 
-### Creating an Analyzer
+### Creating a CodeBase Analyzer
 
 Example - your own toxicity score. You would do the following:
 
@@ -50,23 +50,21 @@ Example - your own toxicity score. You would do the following:
 
 # Architecture Components
 
-This is still changing, but here we go anyway...
-
-There are 4 components to Metropolis:
+There are 5 components to be aware of in Metropolis:
 
 1. Instance Readers - for data aquisition and parsing of information (enrich information with Analyzers)
-1. Collection Steps
+1. Collection Steps - for automating collection activities that take in reader results (e.g. Checkstyle automation)
 1. CodeBase Analyzers - for calculating static properties (e.g. Toxicity, Code Ownership Distribution)
-1. Domain - representing the abstraction of a Codebase (e.g. Class, Namespace, ClassVersionInfo, CodeGraph)
-1. 3DModels & Layouts - for projecting into 3D space a CodeBase
+1. Domain - representing the abstraction of a Codebase (e.g. Instance, CodeGraph, CodeContainer)
+1. 3DModels & Layouts - for projecting a CodeBase into 3D space (e.g. SquaredLayout, CityLayout)
 
-### Parsers
+### Instance Readers
 
-Impelement IInstanceReader. Each parser impelments IInstanceReader so that it can parse and acquire information. This information can then be passed onto one or more Analyzers to enrich the data.
+Implement IInstanceReader. Each parser impelments IInstanceReader so that it can parse and acquire information. This information can then be passed onto one or more Analyzers to enrich the data.
 
 ### Collection Steps
 
-
+Implements ICollectionStep. Essentially this is automation for metric collection tools like checkstyle which rely on you to run through a build tools like Ant, Psake, or even npm. 
 
 ### Analyzers
 
@@ -74,8 +72,8 @@ Implements ICodebaseAnalyzer. Perform more complex parsing logic or calculations
 
 ### Domain
 
-Abstract aspects of soure code from a static analysis, source control, codebase test results (e.g. code coverage), and reusable software patterns (e.g. Repository pattern)
+Abstract aspects of source code from a static analysis, source control, codebase test results (e.g. code coverage), and reusable software patterns (e.g. Repository pattern)
 
-### 3DModels
+### 3DModels & Layouts
 
 This is where all the Model3D libraries are used. All Matrix Transformations and Layouts (e.g. SquaredLayout, MagnitoLayout).
