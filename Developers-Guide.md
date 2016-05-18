@@ -54,14 +54,19 @@ This is still changing, but here we go anyway...
 
 There are 4 components to Metropolis:
 
-1. Parsers - for data aquisition and parsing of information (enrich information with Analyzers)
-1. Analyzers - for calculating static properties (e.g. Toxicity, Code Ownership Distribution)
+1. Instance Readers - for data aquisition and parsing of information (enrich information with Analyzers)
+1. Collection Steps
+1. CodeBase Analyzers - for calculating static properties (e.g. Toxicity, Code Ownership Distribution)
 1. Domain - representing the abstraction of a Codebase (e.g. Class, Namespace, ClassVersionInfo, CodeGraph)
-1. 3DModels - for projecting the properties of the Codebases
+1. 3DModels & Layouts - for projecting into 3D space a CodeBase
 
 ### Parsers
 
-Impelement IClassParser. Each parser impelments IClassParser so that it can parse and aquire information. This information can then be passed onto one or more Analyzers to enrich the data.
+Impelement IInstanceReader. Each parser impelments IInstanceReader so that it can parse and acquire information. This information can then be passed onto one or more Analyzers to enrich the data.
+
+### Collection Steps
+
+
 
 ### Analyzers
 
