@@ -8,6 +8,5 @@
 * Erik Dörnenburg - [SoftVis Collection](http://www.softviscollection.org/) - lots of interesting articles on specific visualizations including toxicity, code ownership distribution, and dependency structure matrix (DSM)
 * NDepend Blog - [treemaps and code coverage](http://blog.ndepend.com/code-visualization-ndepend-treemap/) - very important since Metropolis does a 3D treemap based on lines of code and toxicity. Code coverage is another important element to the equation of code quality
 * NDepend Blog - [Better Code Book](http://landing.ndepend.com/better-code-book-2015) - shows how static code analysis can help improve code
-* Richard Wettel - [Code City](http://wettel.github.io/codecity.html) - for non-commercial use only, but a great visualization tool if you can get your data into MSE format. This tool was totally inspired by this tool - thank you Richard Wettel!
-
+* Richard Wettel - [Code City](http://wettel.github.io/codecity.html) - for non-commercial use only, but a great visualization tool if you can get your data into MSE format.
 More to come...
