@@ -34,7 +34,7 @@ To automate the parsing (highly recommended  since this is a pain to force users
 1. You can consider instead using the base class **BaseCollectionStep** and overriding it. If you have a multi step process (e.g. Eslint and Sloc results for ECMA Script) then use **CompositeCollectionStep**
 1. If you use **BaseCollectionStep** create a constructor that sets useNodePath to true if you are leveraging a nodejs package, otherwise set it to false choose your own adventure (e.g. java checksytle, cpd, etc).
 1. include nodejs dependency in `package.json` or...
-1. If no nodejs package exists either create include the binary in `src\Metropolis.Api\Collection\Bin` just like we did with checkstyle.jar
+1. If no nodejs package exists either create include the binary in `src\Metropolis.Api\Collection\Binaries` just like we did with checkstyle.jar
 
 ### Creating a CodeBase Analyzer
 
