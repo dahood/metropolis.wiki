@@ -1,12 +1,12 @@
-# What is Metropolis?
+## What is Metropolis?
 Metropolis is a code visualization aid to help in review and analysis.
 
-### Example - Hibernate
+## Example - Hibernate
 <p align="center"><img alt="Cityscape of Hibernate" src="https://raw.githubusercontent.com/dahood/metropolis/master/example-metropolis.png"/></p>
 
 Hibernate has over 330,000 lines of code and an average toxicity of 1.335. You can see some areas are very good, but given the size and complexity of this project there are areas of concern highlighted in red. Using Metropolis's code inspector you can view these classes to review this code.
 
-### What are Code Visualization and How can I use them?
+## What are Code Visualization and How can I use them?
 
 Read through the [[Codebase Analysis Primer|Code-Analysis-Primer]] to understand more about code quality measures and how they can be used on software development teams to improve maintainability of the code.
 
