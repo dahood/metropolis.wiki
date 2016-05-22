@@ -13,9 +13,11 @@ Deprecated npm package: https://www.npmjs.com/package/metropolis-core (do NOT US
 
 To create a new release use master branch (currently that is all that exists, but eventually there will be a develop branch)
 
-1. `$ gulp dist` - this will also invokes a `npm install . -g` (optionally test uninstall `npm uninstall -g .`)
-1. `$ npm version patch -m "notes about release"` (or minor or major if it's a big release)
+1. `$ gulp dist` - this will also invokes a `npm install . -g`
+1. `$ npm version patch -m "notes about release"` (replace `patch` with `minor` or `major` if not a patch release)
 1. `$ npm publish` _note: must be jmccracken since I don't want to pay $14/month_
+
+_Sometimes it's also good to test uninstall `npm uninstall . -g` to ensure a clean uninstall._
 
 # How to Extend Metropolis
 
