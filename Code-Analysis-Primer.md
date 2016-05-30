@@ -12,7 +12,7 @@ If using a scale of 0 to 10 like the [Richter scale for earthquakes](https://en.
 * Types/Files - a unit or container of source code - think of it like a folder of files
 * Conciseness - the Lines of Code divided by Types/Files
 * Average Toxicity - the average of all the types/files calculated toxicity score
-* Code Coverage - the % of the code covered by a unit or functional test
+* Code Coverage - the % of the code covered by an automated unit or functional test
 * Code Duplicates - the % of duplicate code that exists in the codebase
 * Code Violations - the number of violations divided by the lines of code
 
