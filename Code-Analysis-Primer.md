@@ -6,6 +6,15 @@ If your code is easy to maintain and extend it is healthy. If it's hard to exten
 
 If using a scale of 0 to 10 like the [Richter scale for earthquakes](https://en.wikipedia.org/wiki/Richter_magnitude_scale) we get progressively worse and worse conditions in the code. An example of a toxicity of 10 might have methods with 15 parameters, be 1000 lines long and has complex Boolean logic nested within it. A toxicity of 0 would mean essentially clean and easy to extend code. For more information on code health please read Erik Doernenburg's helpful article on [How Toxic is Your Code?](http://erik.doernenburg.com/2008/11/how-toxic-is-your-code/).
 
+**Common Measures & Acronyms Used**
+
+* Lines of Code (LOC) - the number of lines of source code within the application - rough indicator of size of the codebase
+* Types/Files - a unit or container of source code - think of it like a folder of files
+* Conciseness - the Lines of Code divided by Types/Files
+* Average Toxicity - the average of all the types/files calculated toxicity score
+* Code Duplicates - the % of duplicate code that exists in the codebase
+* Code Violations - the number of violations divided by the lines of code
+
 # What is Code Conciseness?
 
 When trying to measure the size of a codebase lines of code (LOC) is generally the most common way of describing this. However comparing a 300,000 line application to one that has 30,000 isn't very useful since it appears like the 30,000 line application is only 10% the size. 
