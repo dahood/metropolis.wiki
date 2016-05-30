@@ -1,12 +1,6 @@
 WORK IN PROGRESS - This is a primer on basic code analysis. There is a lot written about this over the years and for more depth than we can ever hope to complete on a simple wiki. Please take a look at the [[Further Reading]] page for an extended bibliography.
 
-# What is code health?
-
-If your code is easy to maintain and extend it is healthy. If it's hard to extend and things seem to be breaking a lot you might have some very unhealthy, or toxic, code. We use measures to indicate health and measure how much of the potentially bad code there is in the system.
-
-If using a scale of 0 to 10 like the [Richter scale for earthquakes](https://en.wikipedia.org/wiki/Richter_magnitude_scale) we get progressively worse and worse conditions in the code. An example of a toxicity of 10 might have methods with 15 parameters, be 1000 lines long and has complex Boolean logic nested within it. A toxicity of 0 would mean essentially clean and easy to extend code. For more information on code health please read Erik Doernenburg's helpful article on [How Toxic is Your Code?](http://erik.doernenburg.com/2008/11/how-toxic-is-your-code/).
-
-**Common Measures & Acronyms Used**
+# Common Measures & Acronyms Used
 
 * Lines of Code (LOC) - the number of lines of source code within the application - rough indicator of size of the codebase
 * Types/Files - a unit or container of source code - think of it like a folder of files
@@ -15,6 +9,12 @@ If using a scale of 0 to 10 like the [Richter scale for earthquakes](https://en.
 * Code Coverage - the % of the code covered by an automated unit or functional test
 * Code Duplicates - the % of duplicate code that exists in the codebase
 * Code Violations - the number of violations divided by the lines of code
+
+# What is code health (aka code toxicity)?
+
+If your code is easy to maintain and extend it is healthy. If it's hard to extend and things seem to be breaking a lot you might have some very unhealthy, or toxic, code. We use measures to indicate health and measure how much of the potentially bad code there is in the system.
+
+If using a scale of 0 to 10 like the [Richter scale for earthquakes](https://en.wikipedia.org/wiki/Richter_magnitude_scale) we get progressively worse and worse conditions in the code. An example of a toxicity of 10 might have methods with 15 parameters, be 1000 lines long and has complex Boolean logic nested within it. A toxicity of 0 would mean essentially clean and easy to extend code. For more information on code health please read Erik Doernenburg's helpful article on [How Toxic is Your Code?](http://erik.doernenburg.com/2008/11/how-toxic-is-your-code/).
 
 # What is Code Conciseness?
 
