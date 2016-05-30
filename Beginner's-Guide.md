@@ -4,6 +4,14 @@ Thank you for trying out metropolis, we are actively developing it to improve th
 
 To get started watch this video: YouTube.com/awesome-greg
 
+## Camera Controls
+
+* To pan up and down HOLD DOWN - CTRL
+* To pan side to side HOLD DOWN - SHIFT
+* To rotate the view HOLD DOWN - ALT
+* To zoom use the mouse wheel or gesture on your touch screen
+
+
 Visualizations are a three step process:
 
 1. Collect Data
