@@ -4,7 +4,7 @@ WORK IN PROGRESS - This is a primer on basic code analysis. There is a lot writt
 
 * Lines of Code (LOC) - the number of lines of source code within the application - rough indicator of size of the codebase
 * Types/Files - a unit or container of source code - think of it like a folder of files
-* Conciseness - the Lines of Code divided by Types/Files
+* Code Conciseness - the Lines of Code divided by Types/Files
 * Average Toxicity - the average of all the types/files calculated toxicity score
 * Code Coverage - the % of the code covered by an automated unit or functional test
 * Code Duplicates - the % of duplicate code that exists in the codebase
