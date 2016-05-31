@@ -10,7 +10,7 @@ Hibernate is an object relational mapping tool used to speed up development of a
 
 Read through the [[Codebase Analysis Primer|Code-Analysis-Primer]] to understand more about code quality measures and how they can be used on software development teams to improve maintainability of the code.
 
-You can also check out the [[Beginner's Guide]].
+You can also check out the [[Beginners Guide]].
 
 ## Current Version
 Metropolis is in beta. You can see the latest here on github or pull the most stable branch off npm.
