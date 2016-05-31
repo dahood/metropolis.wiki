@@ -11,6 +11,10 @@ To get started watch this video: YouTube.com/awesome-greg
 * To rotate the view HOLD DOWN - ALT
 * To zoom use the mouse wheel or gesture on your touch screen
 
+## Code Inspector
+
+* Right click the building to display the details of the instance (e.g. class or file depending on the language)
+
 ## Introduction
 
 Visualizations are a three step process:
