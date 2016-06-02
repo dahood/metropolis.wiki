@@ -1,4 +1,4 @@
-# Advanced Guide
+# Expert Guide
 
 Collecting metrics without Metrobot is sometimes desired.
 
