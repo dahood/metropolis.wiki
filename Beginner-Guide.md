@@ -4,6 +4,9 @@ Thank you for trying out metropolis, we are actively developing it to improve th
 
 To get started watch this video: YouTube.com/awesome-greg
 
+## Ribbon Guide
+![https://raw.githubusercontent.com/dahood/metropolis/master/main-ribbon.png](Metropolis Ribbon Menu)
+
 ## Camera Controls
 
 * To pan up and down HOLD DOWN - CTRL
@@ -14,7 +17,4 @@ To get started watch this video: YouTube.com/awesome-greg
 ## Code Inspector
 
 * Right click the building to display the details of the instance (e.g. class or file depending on the language)
-
-## Ribbon Guide
-<p align="center"><img alt="Metropolis Ribbon Menu" src="https://raw.githubusercontent.com/dahood/metropolis/master/main-ribbon.png"/></p>
 
