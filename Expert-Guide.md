@@ -1,8 +1,18 @@
 # Expert Guide
 
-Collecting metrics without Metrobot is sometimes desired.
+Visualizations are a three step process:
 
-This is how you do it...
+1. Collect Data
+2. Analyze Data (e.g. toxicity calculation)
+3. Visualize it (e.g. city layout, squared layout, code quality radar, ...)
+
+
+## Collect Data
+
+This tends to be the hardest and least valuable part of the producing codebase visualizations. We have to use a variety of open source tools and write parsers to import the data into Metropolis. Once that is complete we can then run analyzers (e.g. Java Toxicity Score) to enrich the dataset.
+
+You can use the the Gather Analysis Wizard (aka metro-bot) to simplify the process considerably. 
+
 
 
 ## Java
