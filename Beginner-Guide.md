@@ -16,4 +16,5 @@ To get started watch this video: YouTube.com/awesome-greg
 * Right click the building to display the details of the instance (e.g. class or file depending on the language)
 
 ## Ribbon Guide
+<p align="center"><img alt="Metropolis Ribbon Menu" src="https://raw.githubusercontent.com/dahood/metropolis/master/main-ribbon.png"/></p>
 
