@@ -5,7 +5,7 @@ Thank you for trying out metropolis, we are actively developing it to improve th
 To get started watch this video: YouTube.com/awesome-greg
 
 ## Ribbon Guide
-![https://raw.githubusercontent.com/dahood/metropolis/master/main-ribbon.png](Metropolis Ribbon Menu)
+![Metropolis Ribbon Menu](https://raw.githubusercontent.com/dahood/metropolis/master/main-ribbon.png)
 
 ## Camera Controls
 
