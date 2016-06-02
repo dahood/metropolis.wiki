@@ -15,17 +15,5 @@ To get started watch this video: YouTube.com/awesome-greg
 
 * Right click the building to display the details of the instance (e.g. class or file depending on the language)
 
-## Introduction
+## Ribbon Guide
 
-Visualizations are a three step process:
-
-1. Collect Data
-2. Analyze Data (e.g. toxicity calculation)
-3. Visualize it (e.g. city layout, squared layout, code quality radar, ...)
-
-
-## Collection Data
-
-This tends to be the hardest and least valuable part of the producing codebase visualizations. We have to use a variety of open source tools and write parsers to import the data into Metropolis. Once that is complete we can then run analyzers (e.g. Java Toxicity Score) to enrich the dataset.
-
-You can use the the Gather Analysis Wizard (aka metro-bot) to simplify the process considerably. 
