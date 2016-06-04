@@ -47,11 +47,3 @@ There is plenty of less than perfect code, like Hibernate for example, that has 
 ## If things are bad
 
 You see an average toxicity of 3.5 and there are no unit tests, then just take a deep breath and work your way into managable goals. Write automated Gherkin tests written around the most important business functions and then instrument them into the codebase.
-
-## Comme si Comme ca ( the code looks so-so)
-
-Work off the top 10 toxic classes and build unit test coverage around them. 
-
-## If things are good
-
-Keep using Metropolis to show your progress across any problem areas that keep causing problems. If everything is looking good, perhaps there is nothing more to do but keep driving amazing features and fixing minor bugs. Ultimately, if you are scoring across all 5-8 measures of code quality then your problems are probably organizational or process related (e.g. waterfall methodologies or poor agile implementations)
