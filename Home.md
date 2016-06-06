@@ -1,16 +1,22 @@
-## What is Metropolis?
+# What is Metropolis?
 Metropolis is a code visualization aid to help in review and analysis.
+
+## How to install?
+
+## How to Install
+
+1. Install NodeJS on [Windows](https://nodejs.org/dist/v6.1.0/node-v6.1.0-x64.msi)
+1. `npm install -g metropolis` 
+
+Currently, Metropolis only support Windows sorry no [WPF on Mono yet](http://www.mono-project.com/docs/gui/wpf/). 
+
+## How to Use?
+After installing please read the [[Beginner-Guide]] or follow the Tip's of the Day tool.
 
 ## Example - Hibernate
 <p align="center"><img alt="Cityscape of Hibernate" src="https://raw.githubusercontent.com/dahood/metropolis/master/example-metropolis.png"/></p>
 
 Hibernate is an object relational mapping tool used to speed up development of applications. Hibernate has over 338,052 lines of code and an average toxicity of 1.3681. You can see some areas are very good, but given the size and complexity of this project there are areas of concern highlighted in red. Using Metropolis's code inspector you can view these classes to review this code.
-
-## What are Code Visualization and How can I use them?
-
-Read through the [[Codebase Analysis Primer|Code-Analysis-Primer]] to understand more about code quality measures and how they can be used on software development teams to improve maintainability of the code.
-
-You can also check out the [[Beginner-Guide]].
 
 ## Current Version
 Metropolis is in beta. You can see the latest here on github or pull the most stable branch off npm.
