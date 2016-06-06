@@ -8,8 +8,8 @@ Metropolis is a code visualization aid to help in review and analysis.
 
 Currently, Metropolis only support Windows sorry no [WPF on Mono yet](http://www.mono-project.com/docs/gui/wpf/). 
 
-## How to Use?
-After installing please read the [[Beginner-Guide]] or follow the Tip's of the Day tool.
+## How Do I Get Started?
+After installing please read the [[Beginner-Guide]] or follow the Tip's of the Day tool in order to import your code and visualize it.
 
 ## Example - Hibernate
 <p align="center"><img alt="Cityscape of Hibernate" src="https://raw.githubusercontent.com/dahood/metropolis/master/example-metropolis.png"/></p>
