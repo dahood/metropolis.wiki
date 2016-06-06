@@ -1,4 +1,4 @@
-WORK IN PROGRESS - This is a primer on basic code analysis. There is a lot written about this topic over the years, way more than we can ever hope to complete on a simple wiki. Please take a look at the [[Further Reading]] page for an extended bibliography.
+WORK IN PROGRESS - This is a primer on basic code analysis. 
 
 # Common Measures & Acronyms Used
 
