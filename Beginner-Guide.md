@@ -1,12 +1,11 @@
 # Welcome to Metropolis
 
-Thank you for trying out metropolis, we are actively developing it to improve the experience. Please feel free to post any feedback to our github issues page.
+Thank you for trying out metropolis, we are actively developing it to improve the experience. Please feel free to post any feedback to our github issues page. Follow the Tip's of the Day for more information on how to use metropolis to improve your code quality (or disable it at start-up).
 
-To get started watch this video: YouTube.com/awesome-greg
-
-## Ribbon Guide
+## How To Import Your Code?
 ![Metropolis Ribbon Menu](https://raw.githubusercontent.com/dahood/metropolis/master/main-ribbon.png)
 
+Follow these steps to import your code into metropolis:
 1. Click on the "Import Data and Code Metrics"
 1. Fill out the form (including the name of the project, source code type, and source code location)
 1. Click "Run Analysis"
