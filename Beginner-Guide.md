@@ -4,8 +4,8 @@ Thank you for trying out metropolis, we are actively developing it to improve th
 
 ## How To Import Your Code?
 ![Metropolis Ribbon Menu](https://raw.githubusercontent.com/dahood/metropolis/master/main-ribbon.png)
-
 Follow these steps to import your code into metropolis:
+
 1. Click on the "Import Data and Code Metrics"
 1. Fill out the form (including the name of the project, source code type, and source code location)
 1. Click "Run Analysis"
