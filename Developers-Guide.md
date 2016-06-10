@@ -15,11 +15,7 @@ use `gulp dist` to test your package before you release it. If a major release i
 
 **Release Process**
 
-
-1. `$ npm version patch -m "notes about release"`
-1. `$ gulp dist` - this will also invokes a `npm install . -g`
-1. `$ npm publish` _note: must be jmccracken since I don't want to pay $14/month_
-1. `$ git push origin master` _ensures that github has the latest package.json in it and AssemblyInfo updates_
+1. `$ gulp dist -m "notes about release"` _if you don't include a -m "commit message" then it won't publish to npm_
 
 # How to Extend Metropolis
 
