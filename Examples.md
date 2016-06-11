@@ -1,1 +1,1 @@
-![Metropolis Toxicity v0.0.40](images\metropolis0040.png)
+![Metropolis Toxicity](images/metropolis0040.png)
