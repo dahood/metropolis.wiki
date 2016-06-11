@@ -1,7 +1,5 @@
 # Welcome to Metropolis
 
-Thank you for trying out Metropolis. We are actively developing it through an extended beta period to improve the experience and collect feedback. Please feel free to post any feedback or report any bugs to our [issues](https://github.com/dahood/metropolis/issues) page and we will try to address it. 
-
 To get started you can follow the **Tip's of the Day** for help on how to use Metropolis to improve your code quality and use the tool itself (you can also disable these tips it at start-up if they get annoying).
 
 ## Why Bother with Code Metrics & Visualizations?
