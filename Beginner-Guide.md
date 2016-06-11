@@ -2,6 +2,13 @@
 
 Thank you for trying out metropolis, we are actively developing it to improve the experience. Please feel free to post any feedback to our github issues page. Follow the Tip's of the Day for more information on how to use metropolis to improve your code quality (or disable it at start-up).
 
+You can look at the [[Examples]] page for open-source software that has been run through Metropolis. Remember that all code has areas that require improvement, even the best software can't breakdown all of it's complexity into easy to understand code. That being said on the whole, we suggest a team try to keep aim for the following metrics for production code (excluding automated tests):
+
+* average toxicity below 0.5
+* code coverage at least 80%
+* code conciseness under 25
+* code duplicates below 3%  
+
 ## How To Import Your Code?
 ![Metropolis Ribbon Menu](https://raw.githubusercontent.com/dahood/metropolis/master/main-ribbon.png)
 Follow these steps to import your code into metropolis:
