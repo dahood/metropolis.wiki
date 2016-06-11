@@ -22,7 +22,7 @@ When trying to measure the size of a codebase lines of code (LOC) is generally t
 
 A more useful way to measure size of the codebase is to divide it by the number of classes (or files in JavaScript). This way a 300,000 line application that has 10,000 types comes out to 30.0 and the 30,000 line of code application that has only 100 types comes to 300.0. This helps understand the relative size of the code and gives an indication of the maintainability.
 
-A low score on code conciseness is better, but the score itself varies language by language. INSERT EXAMPLE HERE.
+A low score on code conciseness is better, below 25 is a good guidepost.
 
 
 ## What are Code Duplicates?
