@@ -10,8 +10,8 @@ Metropolis is a code visualization aid to help in review and analysis.
 Currently, Metropolis only support Windows sorry no [WPF on Mono yet](http://www.mono-project.com/docs/gui/wpf/). 
 
 ### Mac Instructions
-1. Run Windows by installing Parallels (http://www.parallels.com/ca/products/desktop/buy/?pd&new) $80 USD
-1. Buy a copy an Windows (http://www.microsoftstore.com/store/msca/en_CA/pdp/productID.320386900) $150 CAD
+1. Run Windows by installing [Parallels] (http://www.parallels.com/ca/products/desktop/buy/?pd&new)
+1. Buy a copy an [Windows](http://www.microsoftstore.com/store/msca/en_CA/pdp/productID.320386900)
 1. Follow Windows instructions
 
 
