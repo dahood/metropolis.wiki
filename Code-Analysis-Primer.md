@@ -1,4 +1,4 @@
-WORK IN PROGRESS - This is a primer on basic code analysis. 
+This is a simplified guide to some of the terms of static code analysis, for a more in depth treatment of these topics check out the [[Further Reading]]
 
 # Common Measures & Acronyms Used
 
