@@ -11,10 +11,11 @@ People often wonder what good (and bad) software looks like so we have started t
 ### Healthy Code Indicators
 To help development teams understand if they are contributing to a healthy code base, we have put forward the following thresholds:
 
-* Average toxicity below 0.5
-* Code coverage at least 80%
-* Code conciseness under 25
+* Code coverage at least 70%
 * Code duplicates below 3%  
+* Average toxicity for Java & C# under 0.5, ECMA Script/Javascript under 0.65
+* Code conciseness for Java & C# under 30, ECMA Script/Javascript under 80
+
 
 ## How To Import Your Code?
 ![Metropolis Ribbon Menu](https://raw.githubusercontent.com/dahood/metropolis/master/main-ribbon.png)
