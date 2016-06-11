@@ -2,6 +2,8 @@
 
 To get started you can follow the **Tip's of the Day** for help on how to use Metropolis to improve your code quality and use the tool itself (you can also disable these tips it at start-up if they get annoying).
 
+If you are new to static code analysis it might be helpful to read through the [[Code Analysis Primer]] to get familiar with some of the terms used like toxicity, code duplicates, etc.
+
 ## Why Bother with Code Metrics & Visualizations?
 
 People often wonder what good (and bad) software looks like so we have started to post some [[examples]] of  open-source software projects. All code has areas that require improvement and even the best software cannot avoid this truth. With measuring code quality with metrics and visualizations we must focus not on the absolute score, but the delta between iterations of development. We want to see things trend towards better and better scores until we reach a good level. Striving for perfection in code metrics is missing the point, these visuals are street lights to help keep us on the road towards effective and reliable software.
