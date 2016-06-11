@@ -1,6 +1,10 @@
 # What is Metropolis?
 Metropolis is a code visualization aid to help in review and analysis.
 
+## Welcome to Metropolis
+
+Thank you for trying out Metropolis. We are actively developing it through an extended beta period to improve the experience and collect feedback. Please feel free to post any feedback or report any bugs to our [issues](https://github.com/dahood/metropolis/issues) page and we will try to address it. 
+
 ## How to Install
 
 ### Windows Instructions
