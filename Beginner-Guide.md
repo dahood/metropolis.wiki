@@ -8,7 +8,8 @@ If you are new to static code analysis it might be helpful to read through the [
 
 People often wonder what good (and bad) software looks like so we have started to post some [[examples]] of  open-source software projects. All code has areas that require improvement and even the best software cannot avoid this truth. With measuring code quality with metrics and visualizations we must focus not on the absolute score, but the delta between iterations of development. We want to see things trend towards better and better scores until we reach a good level. Striving for perfection in code metrics is missing the point, these visuals are street lights to help keep us on the road towards effective and reliable software.
 
-That said, we have developed some guiding princles on what healthy code looks like. We suggest development teams aim to work towards the following metrics:
+### Healthy Code Indicators
+To help development teams understand if they are contributing to a healthy code base, we have put forward the following thresholds:
 
 * Average toxicity below 0.5
 * Code coverage at least 80%
