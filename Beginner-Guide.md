@@ -11,10 +11,12 @@ People often wonder what good (and bad) software looks like so we have started t
 ### Scoring your Application's Code Health
 We have put forward some generalized thresholds to help you score your application across the entire code base. We believe these thresholds, when met or exceeded, will lead to sustainable code:
 
-* Code coverage at least 70%
-* Code duplicates below 3%  
-* Average toxicity for Java & C# under 0.5, ECMA Script/Javascript under 0.65
-* Code conciseness for Java & C# under 30, ECMA Script/Javascript under 80
+| Metric            | ECMA Script / JavaScript  | Java              | C#               |
+|-------------------|---------------------------|-------------------|------------------|
+| Average Toxicity  |  less than 0.65           | less than 0.5     | less than 0.5    |
+| Code Conciseness  |  less than 80 		    | less than 30      | less than 30     |
+| Code Duplicates   |  less than 3%             | less than 3%      | less than 3%     |
+| Code Coverage     |  greater than 70%         | greater than 75%  | greater than 75% |
 
 
 ## How To Import Your Code?
