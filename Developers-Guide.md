@@ -24,12 +24,12 @@ use `gulp dist` to test your package before you release it. If a major release i
 Example - cpd - copy paste detector in apache pmp. You would do the following:
 
 1. Extend **IInstanceReader** (e.g. `ICPDReader`) - main responsibility of a reader is to parse out the metrics from the metrics results
-1. Include any collection metrics specific settings in `src\Metropolis.Api\CollectionSettings`. Don't forget to set the visual studio setting in the project on the file to type Content so it will come along with metropolis when it is installed for users. Look at `.eslintrc.json` and `metropolis_checkstyle_metrics.xml` as examples of this.
 
 To automate the parsing (highly recommended  since this is a pain to force users to do):
 
 1. Extend **ICollectionStep** - automation step (or steps if composite like with JavaScript) that runs external parsers and analyzers like PuppyCrawler's Java Checkstyles in `src\Metropolis.Api\Collection\Steps`
 1. Any settings files (like `.eslintrc.json` or `metropolis_checkstyle_metrics.xml` should be included in the solution under `src\Metropolis.Api\Collection\Settings` and ensure it is copied as type "Content" and "Always Copy" in visual studio project file.
+1.  Include any collection metrics specific settings in `src\Metropolis.Api\CollectionSettings`. Don't forget to set the visual studio setting in the project on the file to type Content so it will come along with metropolis when it is installed for users. Look at `.eslintrc.json` and `metropolis_checkstyle_metrics.xml` as examples of this.
 1. You can consider instead using the base class **BaseCollectionStep** and overriding it. If you have a multi step process (e.g. Eslint and Sloc results for ECMA Script) then use **CompositeCollectionStep**
 1. If you use **BaseCollectionStep** create a constructor that sets useNodePath to true if you are leveraging a nodejs package, otherwise set it to false choose your own adventure (e.g. java checksytle, cpd, etc).
 1. include nodejs dependency in `package.json` or...
