@@ -4,7 +4,7 @@ Metropolis is a code visualization & analysis tool to help gather metrics as wel
 Metrobot (aka the wizard) will allow you to input a little bit of information about your codebase (e.g. ECMA 6, src directory, and eslint ignore file) and it will collect all the metrics into the visualizer for you.
 Metrobot continues to learn to read more metrics files and is able to understand more dimensions of code quality (e.g. code duplicates, defects, code violations, code coverage, toxicity, etc). 
 
-The term code city originated with [Richard Wettel](http://wettel.github.io/) smalltalk based visualizer named CodeCity. 
+The term code city originated with [Richard Wettel](http://wettel.github.io/) smalltalk based visualizer named CodeCity, this project would not have existed without his vision.
 
 ## How to Install
 
