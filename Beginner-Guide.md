@@ -9,14 +9,14 @@ If you are new to code analysis it might be helpful to read through the [[Code A
 People often wonder what good (and bad) software looks like so we have started to post some [[examples]] of  open-source software projects. All code has areas that require improvement and even the best software cannot avoid this truth. We measure code quality with metrics and visualizations to help us get a sense of where we are relative to where we have been. It's easy to focus on an absolute score, but it's important to focus on the delta between iterations of development. We want to see things trend towards better and better scores until we reach a good level. Striving for perfection in code metrics is missing the point, these visuals are street lights to help keep us on the road towards effective and reliable software.
 
 ### Scoring your Application's Code Health
-After being asked repeatedly what is a good vs a bad score we are publishing some guideposts of what is a manageable level of technical debt. Any score in the opposite direction of these numbers needs to focus more improving the design by adding tests and breaking apart complexity.
-
 | Metric            | ECMA Script / JavaScript  | Java              | C#               |
 |-------------------|---------------------------|-------------------|------------------|
 | Average Toxicity  |  less than 0.65           | less than 1.0     | less than 0.7    |
 | Code Conciseness  |  less than 80 		| less than 60      | less than 15     |
 | Code Duplicates   |  less than 5%             | less than 5%      | less than 5%     |
 | Code Coverage     |  greater than 70%         | greater than 70%  | greater than 70% |
+
+The above table was created after performing multiple code reviews both with and out Metropolis. They an acceptable level of technical debt within the system. If a score for the code you are analyzing goes in the opposite direction of these numbers then more investigation is probably needed.
 
 
 ## How To Import Your Code?
