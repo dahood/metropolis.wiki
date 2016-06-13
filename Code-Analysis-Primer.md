@@ -26,9 +26,11 @@ As stated before, this is only a primer on code analysis. For a more in depth tr
 
 ## What is Code Conciseness?
 
-When trying to measure the size of a code base lines of code (LOC) is generally the most common way of describing this. However comparing a 300,000 line application to one that has 30,000 isn't very useful since it appears like the 30,000 line application is only 10% the size. A low score on code conciseness is better.
+When trying to measure the size of a code base lines of code (LOC) is generally the most common way of describing this. However comparing a 300,000 line application to one that has 30,000 isn't very useful since it appears like the 30,000 line application is only 10% the size. 
 
 A more useful way to measure size of the code base is to divide it by the number of classes (or files in JavaScript). This way a 300,000 line application that has 10,000 types comes out to 30.0 and the 30,000 line of code application that has only 100 types comes to 300.0. This helps understand the relative size of the code and gives an indication of the maintainability. 
+
+A lower the code conciseness the better, as it means you are able to evenly distribute the complexity of your software design.
 
 ## What is Average Toxicity?
 
