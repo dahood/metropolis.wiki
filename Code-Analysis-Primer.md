@@ -1,4 +1,4 @@
-This primer helps you understand static code analysis. Static Code Analysis is the use of automated tools (like tools that count lines of code) that scan thousands of lines of code and pulling out meaning.
+This primer helps you understand static code analysis. Static code analysis is the use of automated tools (like tools that count lines of code) that scan thousands of lines of code and pulling out meaning.
 
 It produces industry standard metrics, like cyclomatic complexity, to tell us something might be wrong with a part of the code. The field of static code analysis has been well studied academically, but in most of the industry these are being used in limited forms.
 
