@@ -15,8 +15,8 @@ We have put forward some generalized thresholds to help you score your code base
 |-------------------|---------------------------|-------------------|------------------|
 | Average Toxicity  |  less than 0.65           | less than 1.0     | less than 0.7    |
 | Code Conciseness  |  less than 80 		| less than 60      | less than 15     |
-| Code Duplicates   |  less than 3%             | less than 3%      | less than 3%     |
-| Code Coverage     |  greater than 70%         | greater than 75%  | greater than 75% |
+| Code Duplicates   |  less than 5%             | less than 5%      | less than 5%     |
+| Code Coverage     |  greater than 70%         | greater than 70%  | greater than 70% |
 
 
 ## How To Import Your Code?
