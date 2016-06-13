@@ -9,7 +9,7 @@ If you are new to code analysis it might be helpful to read through the [[Code A
 People often wonder what good (and bad) software looks like so we have started to post some [[examples]] of  open-source software projects. All code has areas that require improvement and even the best software cannot avoid this truth. We measure code quality with metrics and visualizations to help us get a sense of where we are relative to where we have been. It's easy to focus on an absolute score, but it's important to focus on the delta between iterations of development. We want to see things trend towards better and better scores until we reach a good level. Striving for perfection in code metrics is missing the point, these visuals are street lights to help keep us on the road towards effective and reliable software.
 
 ### Scoring your Application's Code Health
-We have put forward some generalized thresholds to help you score your code base. We believe these thresholds, when met or exceeded, will lead to sustainable code:
+After being asked repeatedly what is a good vs a bad score we are publishing some guideposts of what is a manageable level of technical debt. Any score in the opposite direction of these numbers needs to focus more improving the design by adding tests and breaking apart complexity.
 
 | Metric            | ECMA Script / JavaScript  | Java              | C#               |
 |-------------------|---------------------------|-------------------|------------------|
