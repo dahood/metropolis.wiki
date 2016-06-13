@@ -3,7 +3,7 @@ This is a simplified guide to some of the terms of static code analysis, for a m
 ## Common Measures & Acronyms Used
 
 * Lines of Code (LOC) - the number of lines of source code within the application - rough indicator of size of the codebase
-* Types/Files - a unit or container of source code - think of it like a folder of files
+* Types or Files - a unit or container of source code - think of it like an object in OO languages, or a file containing code (e.g. ECMA or Javascript)
 * Code Conciseness - the Lines of Code divided by Types/Files
 * Average Toxicity - the average of all the types/files calculated toxicity score
 * Code Coverage - the % of the code covered by an automated unit or functional test
