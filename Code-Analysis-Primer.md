@@ -1,6 +1,6 @@
 This primer helps you understand static code analysis. Static Code Analysis is the use of automated tools (like tools that count lines of code) that scan thousands of lines of code and pulling out meaning.
 
-Static code analysis teaches us to industry standard indicators, like cyclomatic complexity, to tell us something might be wrong with a part of the code. The field of static code analysis has been well studied academically, but in most of the industry these are being used in limited forms.
+It produces industry standard metrics, like cyclomatic complexity, to tell us something might be wrong with a part of the code. The field of static code analysis has been well studied academically, but in most of the industry these are being used in limited forms.
 
 The basics of static code analysis form around telling us how maintainable a piece of software is. If you were to read each line of code yourself, eventually you would say the code is good (e.g. easy to extend) or bad (e.g. hard to understand, full of complexity, etc). The static code analysis helps us get to that determination across thousands of lines of code in seconds using specialized programs like Java Checkstyle.
 
