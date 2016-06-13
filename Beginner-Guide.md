@@ -11,7 +11,7 @@ People often wonder what good (and bad) software looks like so we have started t
 ### Scoring your Application's Code Health
 | Metric            | ECMA Script / JavaScript  | Java              | C#               |
 |-------------------|---------------------------|-------------------|------------------|
-| Average Toxicity  |  less than 0.65           | less than 1.0     | less than 0.7    |
+| [Average Toxicity](https://github.com/dahood/metropolis/tree/master/src/Metropolis.Api/Analyzers/Toxicity)  |  less than 0.65           | less than 1.0     | less than 0.7    |
 | Code Conciseness  |  less than 80 		| less than 60      | less than 15     |
 | Code Duplicates   |  less than 5%             | less than 5%      | less than 5%     |
 | Code Coverage     |  greater than 70%         | greater than 70%  | greater than 70% |
