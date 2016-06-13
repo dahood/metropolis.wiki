@@ -16,7 +16,7 @@ People often wonder what good (and bad) software looks like so we have started t
 | Code Duplicates   |  less than 5%             | less than 5%      | less than 5%     |
 | Code Coverage     |  greater than 70%         | greater than 70%  | greater than 70% |
 
-The above table was created after performing multiple code reviews both with and out Metropolis. If your meeting or exceeding all of these metrics, then you probably have an acceptable level of technical debt within the system. However, if your scores are going in the opposite direction of these numbers then your technical debt is likely causing significant problems with maintainability (e.g. adding new features, fixing bugs quickly, etc).
+The above table was created after performing multiple code reviews both with and out Metropolis. If you are meeting or exceeding all of these metrics then you probably have an acceptable level of technical debt within the system. However, if your scores are going in the opposite direction of these numbers then your technical debt is likely causing significant problems with maintainability (e.g. adding new features, fixing bugs quickly, etc).
 
 
 ## How To Import Your Code?
