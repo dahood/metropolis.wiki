@@ -2,11 +2,11 @@
 
 Code analysis is the use of automated tools (like tools that count lines of code) that scan thousands of lines of code and pulling out meaning.
 
-It produces industry standard metrics, like [cyclomatic complexity](https://en.wikipedia.org/wiki/Cyclomatic_complexity), to tell us something might be wrong with a part of the code. The field of static code analysis has been well studied academically, but in most of the industry these are being used in limited forms.
+It produces industry standard metrics, like [cyclomatic complexity](https://en.wikipedia.org/wiki/Cyclomatic_complexity), to tell us something might be wrong with a part of the code. 
 
-The basics of static code analysis form around telling us how maintainable a piece of software is. If you were to read each line of code yourself, eventually you would say the code is good (e.g. easy to extend) or bad (e.g. hard to understand, full of complexity, etc). The static code analysis helps us get to that determination across thousands of lines of code in seconds using specialized programs like Java Checkstyle.
+The basics of code analysis form around telling us how maintainable a piece of software is. If you were to read each line of code yourself, eventually you would say the code is good (e.g. easy to extend) or bad (e.g. hard to understand, full of complexity, etc). The static code analysis helps us get to that determination across thousands of lines of code in seconds using specialized programs like Java Checkstyle.
 
-As stated before, this is only a primer on static code analysis. For a more in depth treatment of these topics check out the [[Further Reading]] section.
+As stated before, this is only a primer on code analysis. For a more in depth treatment of these topics check out the [[Further Reading]] section.
 
 ## Common Measures & Acronyms Used
 
