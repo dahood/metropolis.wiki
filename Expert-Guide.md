@@ -11,7 +11,7 @@ Visualizations are a three step process:
 
 This tends to be the hardest and least valuable part of the producing codebase visualizations. We have to use a variety of open source tools and write parsers to import the data into Metropolis. Once that is complete we can then run analyzers (e.g. Java Toxicity Score) to enrich the dataset.
 
-You can use the the Gather Analysis Wizard (aka metro-bot) to simplify the process considerably. 
+You can use the the Metrobot to simplify the process considerably. 
 
 
 
