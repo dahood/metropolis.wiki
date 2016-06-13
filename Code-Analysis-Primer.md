@@ -11,18 +11,24 @@ As stated before, this is only a primer on code analysis. For a more in depth tr
 ## Common Measures & Acronyms Used
 
 **Lines of Code (LOC)** - the number of lines of source code within the application - rough indicator of size of the codebase
+
 **Types or Files** - a unit or container of source code - think of it like an object in OO languages, or a file containing code (e.g. ECMA or Javascript)
+
 **Code Conciseness** - the Lines of Code divided by Types/Files
+
 **Average Toxicity** - the average of all the types/files calculated toxicity score
+
 **Code Coverage** - the % of the code covered by an automated unit or functional test
-**Code Duplicates** - the % of duplicate code that exists in the codebase
+
+**Code Duplicates** - the % of duplicate code that exists in the code base
+
 **Code Violations** - the number of violations divided by the lines of code
 
 ## What is Code Conciseness?
 
-When trying to measure the size of a codebase lines of code (LOC) is generally the most common way of describing this. However comparing a 300,000 line application to one that has 30,000 isn't very useful since it appears like the 30,000 line application is only 10% the size. A low score on code conciseness is better.
+When trying to measure the size of a code base lines of code (LOC) is generally the most common way of describing this. However comparing a 300,000 line application to one that has 30,000 isn't very useful since it appears like the 30,000 line application is only 10% the size. A low score on code conciseness is better.
 
-A more useful way to measure size of the codebase is to divide it by the number of classes (or files in JavaScript). This way a 300,000 line application that has 10,000 types comes out to 30.0 and the 30,000 line of code application that has only 100 types comes to 300.0. This helps understand the relative size of the code and gives an indication of the maintainability. 
+A more useful way to measure size of the code base is to divide it by the number of classes (or files in JavaScript). This way a 300,000 line application that has 10,000 types comes out to 30.0 and the 30,000 line of code application that has only 100 types comes to 300.0. This helps understand the relative size of the code and gives an indication of the maintainability. 
 
 ## What is Average Toxicity?
 
