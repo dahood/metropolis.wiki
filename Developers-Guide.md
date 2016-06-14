@@ -17,6 +17,25 @@ use `gulp dist` to test your package before you release it. If a major release i
 
 1. `$ gulp dist -m "notes about release"` _if you don't include a -m "commit message" then it won't publish to npm_
 
+# What's in Development (beta)?
+
+* Code Duplicates (using CPD)
+* Easier C# metric collection (using msbuild & metropolis ignore file & fxcop)
+
+## What's On the Horizon for version 1.0?
+* Code Coverage CollectionSteps & InstanceReaders 
+** dotCover in C#
+** Java?
+** ECMA Script?
+* Code Violations CollectionSteps & InstanceReaders 
+** Java = checkstyle w/ [Google](https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml),  
+** ECMA Script - eslint w/ [AirBnB](https://github.com/airbnb/javascript/tree/master/packages/eslint-config-airbnb)
+** C# - FxCop??? 
+* GitLog information - what files are most checked in/modified/merged?
+** `git log --pretty=format: --name-only | sort | uniq -c | sort -rg | head -10`
+** `git effort`
+
+
 # How to Extend Metropolis
 
 ### Adding a parser of a new metric tool 
