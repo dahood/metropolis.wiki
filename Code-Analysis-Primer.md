@@ -12,7 +12,7 @@ As stated before, this is only a primer on code analysis. For a more in depth tr
 
 **Types or Files** - a unit or container of source code - think of it like an object in OO languages, or a file containing code (e.g. ECMA or Javascript)
 
-**Code Conciseness** - the Lines of Code divided by Types/Files
+**Code Density** - the Lines of Code divided by Types/Files
 
 **Average Toxicity** - the average of all the types/files calculated toxicity score
 
