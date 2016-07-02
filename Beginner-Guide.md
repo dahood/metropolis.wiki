@@ -47,7 +47,9 @@ You can combine the layouts and heatmaps in any combination such as Squared & To
 ![Metropolis Code Inspector](images/layout-toxicity.png)
 
 Or City layout with Duplicates:
+
 ![Metropolis Code Inspector](images/layout-duplicates.png)
+
 
 ## Code Inspector
 Right click the building to display the details of the code.
