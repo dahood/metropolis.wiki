@@ -39,6 +39,7 @@ Follow these steps to import your code into metropolis:
 * To zoom use the mouse wheel or gesture on your touch screen
 
 ## Code Inspector
+Right click the building to display the details of the code.
 
-* Right click the building to display the details of the instance (e.g. class or file depending on the language)
+![Metropolis Code Inspector](images/code-inspector1.png)
 
