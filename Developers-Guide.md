@@ -15,6 +15,7 @@ use `gulp dist` to test your package before you release it. If a major release i
 
 **Release Process**
 
+1. `npm version patch -m "notes about release"`
 1. `$ gulp dist -m "notes about release"` _if you don't include a -m "commit message" then it won't publish to npm_
 
 # What's in Development (beta)?
