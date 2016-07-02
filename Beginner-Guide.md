@@ -38,6 +38,17 @@ Follow these steps to import your code into metropolis:
 * To rotate on X-axis HOLD DOWN - CTRT ALT
 * To zoom use the mouse wheel or gesture on your touch screen
 
+## Layouts and Heat Maps
+
+Metropolis has different code layouts and heat maps to visualize different points of view. Metropolis has a squared and city layout which give a different look to the code base you are reviewing. It also has a toxicity and a duplicate heat map. More heatmaps are in development (e.g. Code Coverage, Violations, source control access history, etc).
+
+You can combine the layouts and heatmaps in any combination such as Squared & Toxicity:
+
+![Metropolis Code Inspector](images/layout-toxicity.png)
+
+Or City layout with Duplicates:
+![Metropolis Code Inspector](images/layout-duplicates.png)
+
 ## Code Inspector
 Right click the building to display the details of the code.
 
