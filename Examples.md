@@ -3,3 +3,6 @@
 
 ### Metropolis v0.0.40 including unit tests (beta)
 ![Metropolis Toxicity](images/metropolis0040.png)
+
+### Metropolis v0.0.62 API only (beta)
+![Metropolis Toxicity](images/metropolis0062-api-only.png)
