@@ -9,6 +9,7 @@ If you are new to code analysis it might be helpful to read through the [[Code A
 People often wonder what good (and bad) software looks like so we have started to post some [[examples]] of  open-source software projects. All code has areas that require improvement and even the best software cannot avoid this truth. We measure code quality with metrics and visualizations to help us get a sense of where we are relative to where we have been. It's easy to focus on an absolute score, but it's important to focus on the delta between iterations of development. We want to see things trend towards better and better scores until we reach a good level. Striving for perfection in code metrics is missing the point, these visuals are street lights to help keep us on the road towards effective and reliable software.
 
 ### Scoring your Application's Code Health
+
 | Metric            | ECMA Script / JavaScript  | Java              | C#               |
 |-------------------|---------------------------|-------------------|------------------|
 | [Average Toxicity](https://github.com/dahood/metropolis/tree/master/src/Metropolis.Api/Analyzers/Toxicity)  |  less than 0.65           | less than 1.0             | less than 0.7     |
@@ -24,11 +25,10 @@ If you want even more reliable and effective software then here are the scores w
 
 | Metric            | ECMA Script / JavaScript  | Java              | C#               |
 |-------------------|---------------------------|-------------------|------------------|
-| [Average Toxicity](https://github.com/dahood/metropolis/tree/master/src/Metropolis.Api/Analyzers/Toxicity)  |  less than 0.65           | less than 1.0             | less than 0.7     |
-| Code Density      |  less than 80 		| less than 60      | less than 15     |
-| Code Duplicates   |  less than 5%             | less than 5%      | less than 5%     |
-| Code Coverage     |  greater than 70%         | greater than 70%  | greater than 70% |
-
+| Average Toxicity  |  less than 0.4            | less than 0.8     | less than 0.4    |
+| Code Density      |  less than 70 		| less than 45      | less than 15     |
+| Code Duplicates   |  less than 3%             | less than 3%      | less than 3%     |
+| Code Coverage     |  greater than 80%         | greater than 80%  | greater than 80% |
 
 ## How To Import Your Code?
 ![Metropolis Ribbon Menu](https://raw.githubusercontent.com/dahood/metropolis/master/main-ribbon.png)
