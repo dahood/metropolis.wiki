@@ -2,9 +2,15 @@
 
 Code analysis is the review and interpretation of source code that helps determine the quality of the code. Historically peer based code reviews & code audits were the main method of performing code analysis. Since around 2009, the industry has been moving to use automated tools, for example [SonarCube](http://www.sonarqube.org/), to quickly review thousands of lines of code and focus on areas of interest.
 
-Modern code analysis is a three step process. First, collect all the information you can on the code using automated tools that scan thousands of lines of code. Second, pull all this information together into industry standard measures, like [cyclomatic complexity](https://en.wikipedia.org/wiki/Cyclomatic_complexity). Third, interpret and visualize the code to help describe the overall and specific problems or challenges that the software team can focus on. Visualization tools, like Metropolis, try to help reduce the pain of the first two steps in this process.
+Code analysis is a three step process: acquisition, analysis, and visualization. 
 
-The basics of code analysis form around telling us how maintainable a piece of software is. If you were to read each line of code yourself, eventually you would say the code is good (e.g. easy to extend) or bad (e.g. hard to understand, full of complexity, etc). Instead of reading code line by line we have come up with metrics, like cyclomatic complexity, to helps us get to that determination across thousands of lines of code. Now we can in seconds using specialized programs like [Java Checkstyle](http://checkstyle.sourceforge.net/) scan codebases like Hibernate which has some 338,052 lines of code.
+1. Collect all the information you can on the code using automated tools that scan thousands of lines of code. 
+1. Analyze this information together into industry standard measures, like [cyclomatic complexity](https://en.wikipedia.org/wiki/Cyclomatic_complexity).
+1. Visualize the code to help describe the overall and specific problems or challenges that the software team can focus on. 
+
+Visualization tools like **Metropolis** speed up this labor-intensive process and allow the reviewer to spend more time on interpretation and in-depth analysis.
+
+Code analysis assist in telling you how maintainable a piece of software is. If you were to read each line of code yourself, eventually you would say the code is good (e.g. easy to extend) or bad (e.g. hard to understand, full of complexity, etc). Instead of reading code line by line we have come up with metrics, like cyclomatic complexity, to helps us get to that determination across thousands of lines of code. Now we can in seconds using specialized programs like [Java Checkstyle](http://checkstyle.sourceforge.net/) scan codebases like Hibernate which has some 338,052 lines of code.
 
 This page is only a primer on code analysis. For a more in depth treatment on code analysis take a look at the [[Further Reading]] section.
 
