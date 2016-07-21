@@ -19,9 +19,9 @@ People often wonder what good (and bad) software looks like so we have started t
 
 The above table was created after performing multiple code reviews both with and without Metropolis. If you are meeting or exceeding all of these metrics then you probably have an acceptable level of technical debt within the system. However, if your scores are going in the opposite direction of these numbers then your technical debt is likely causing significant problems with maintainability (e.g. adding new features, fixing bugs quickly, etc).
 
-### What's a Good Score?
+### What's a Great Score?
 
-If you want even more reliable and effective software then here are the scores we consider better goals.
+While hitting the targets from the above table are acceptable, the real goal is to get a great score. Scores in the ranges on the table below are exemplars of well crafted software.
 
 | Metric            | ECMA Script / JavaScript  | Java              | C#               |
 |-------------------|---------------------------|-------------------|------------------|
