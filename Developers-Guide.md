@@ -6,11 +6,11 @@
 1. Run Gulp `$ gulp`
 
 ## Important Locations
-Log Files: `C:\Users\jon\AppData\Roaming\npm\node_modules\metropolis\dist\logs`
+Log Files: `C:\Users\<windows_user_name>\AppData\Roaming\npm\node_modules\metropolis\dist\logs`
 
-Metrics Files: `C:\Users\jon\AppData\Roaming\Metropolis`
+Metrics Files: `C:\Users\<windows_user_name>\AppData\Roaming\Metropolis`
 
-Build Artifacts (msbuild output): `C:\Users\jon\AppData\Roaming\Metropolis`
+Build Artifacts (msbuild output): `C:\Users\<windows_user_name>\AppData\Roaming\Metropolis`
 
 # Release & Publish Instructions
 
