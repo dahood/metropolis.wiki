@@ -4,11 +4,6 @@ To get started you can follow the **Tip's of the Day** for help on how to use Me
 
 If you are new to code analysis it might be helpful to read through the [[Code Analysis Primer]] to get familiar with terms used like toxicity, code duplicates, etc before proceeding with running an analysis of your code.
 
-## Why Bother with Code Metrics & Visualizations?
-
-People often wonder what good (and bad) software looks like so we have started to post some [[examples]] of  open-source software projects. All code has areas that require improvement and even the best software cannot avoid this truth. We measure code quality with metrics and visualizations to help us get a sense of where we are relative to where we have been. It's easy to focus on an absolute score, but it's important to focus on the delta between iterations of development. We want to see things trend towards better and better scores until we reach a good level. Striving for perfection in code metrics is missing the point, these visuals are street lights to help keep us on the road towards effective and reliable software.
-
-
 ## How To Import Your Code?
 ![Metropolis Ribbon Menu](https://raw.githubusercontent.com/dahood/metropolis/master/main-ribbon.png)
 Follow these steps to import your code into metropolis:
@@ -38,6 +33,11 @@ Build Artifacts (msbuild output): `C:\Users\<windows_user_name>\AppData\Roaming\
 * To rotate on Y-axis HOLD DOWN - SHIFT ALT
 * To rotate on X-axis HOLD DOWN - CTRT ALT
 * To zoom use the mouse wheel or gesture on your touch screen
+
+## Why Bother with Code Metrics & Visualizations?
+
+People often wonder what good (and bad) software looks like so we have started to post some [[examples]] of  open-source software projects. All code has areas that require improvement and even the best software cannot avoid this truth. We measure code quality with metrics and visualizations to help us get a sense of where we are relative to where we have been. It's easy to focus on an absolute score, but it's important to focus on the delta between iterations of development. We want to see things trend towards better and better scores until we reach a good level. Striving for perfection in code metrics is missing the point, these visuals are street lights to help keep us on the road towards effective and reliable software.
+
 
 ### Scoring your Application's Code Health
 
