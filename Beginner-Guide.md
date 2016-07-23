@@ -8,27 +8,6 @@ If you are new to code analysis it might be helpful to read through the [[Code A
 
 People often wonder what good (and bad) software looks like so we have started to post some [[examples]] of  open-source software projects. All code has areas that require improvement and even the best software cannot avoid this truth. We measure code quality with metrics and visualizations to help us get a sense of where we are relative to where we have been. It's easy to focus on an absolute score, but it's important to focus on the delta between iterations of development. We want to see things trend towards better and better scores until we reach a good level. Striving for perfection in code metrics is missing the point, these visuals are street lights to help keep us on the road towards effective and reliable software.
 
-### Scoring your Application's Code Health
-
-| Metric            | ECMA Script / JavaScript  | Java              | C#               |
-|-------------------|---------------------------|-------------------|------------------|
-| [Average Toxicity](https://github.com/dahood/metropolis/tree/master/src/Metropolis.Api/Analyzers/Toxicity)  |  less than 0.65           | less than 1.0             | less than 0.7     |
-| Code Density      |  less than 80 		| less than 60      | less than 15     |
-| Code Duplicates   |  less than 5%             | less than 5%      | less than 5%     |
-| Code Coverage     |  greater than 70%         | greater than 70%  | greater than 70% |
-
-The above table was created after performing multiple code reviews both with and without Metropolis. If you are meeting or exceeding all of these metrics then you probably have an acceptable level of technical debt within the system. However, if your scores are going in the opposite direction of these numbers then your technical debt is likely causing significant problems with maintainability (e.g. adding new features, fixing bugs quickly, etc).
-
-### What's a Great Score?
-
-While hitting the targets from the above table are acceptable, the real goal is to get a great score. Scores in the ranges on the table below are exemplars of well crafted software.
-
-| Metric            | ECMA Script / JavaScript  | Java              | C#               |
-|-------------------|---------------------------|-------------------|------------------|
-| Average Toxicity  |  less than 0.4            | less than 0.8     | less than 0.4    |
-| Code Density      |  less than 70 		| less than 45      | less than 15     |
-| Code Duplicates   |  less than 3%             | less than 3%      | less than 3%     |
-| Code Coverage     |  greater than 80%         | greater than 80%  | greater than 80% |
 
 ## How To Import Your Code?
 ![Metropolis Ribbon Menu](https://raw.githubusercontent.com/dahood/metropolis/master/main-ribbon.png)
@@ -59,6 +38,28 @@ Build Artifacts (msbuild output): `C:\Users\<windows_user_name>\AppData\Roaming\
 * To rotate on Y-axis HOLD DOWN - SHIFT ALT
 * To rotate on X-axis HOLD DOWN - CTRT ALT
 * To zoom use the mouse wheel or gesture on your touch screen
+
+### Scoring your Application's Code Health
+
+| Metric            | ECMA Script / JavaScript  | Java              | C#               |
+|-------------------|---------------------------|-------------------|------------------|
+| [Average Toxicity](https://github.com/dahood/metropolis/tree/master/src/Metropolis.Api/Analyzers/Toxicity)  |  less than 0.65           | less than 1.0             | less than 0.7     |
+| Code Density      |  less than 80 		| less than 60      | less than 15     |
+| Code Duplicates   |  less than 5%             | less than 5%      | less than 5%     |
+| Code Coverage     |  greater than 70%         | greater than 70%  | greater than 70% |
+
+The above table was created after performing multiple code reviews both with and without Metropolis. If you are meeting or exceeding all of these metrics then you probably have an acceptable level of technical debt within the system. However, if your scores are going in the opposite direction of these numbers then your technical debt is likely causing significant problems with maintainability (e.g. adding new features, fixing bugs quickly, etc).
+
+### What's a Great Score?
+
+While hitting the targets from the above table are acceptable, the real goal is to get a great score. Scores in the ranges on the table below are exemplars of well crafted software.
+
+| Metric            | ECMA Script / JavaScript  | Java              | C#               |
+|-------------------|---------------------------|-------------------|------------------|
+| Average Toxicity  |  less than 0.4            | less than 0.8     | less than 0.4    |
+| Code Density      |  less than 70 		| less than 45      | less than 15     |
+| Code Duplicates   |  less than 3%             | less than 3%      | less than 3%     |
+| Code Coverage     |  greater than 80%         | greater than 80%  | greater than 80% |
 
 ## Layouts and Heat Maps
 
