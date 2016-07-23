@@ -16,18 +16,6 @@ Screenshots: `C:\Users\<windows_user_name>\Documents\Metropolis\screenshots`
 
 Auto-save folder: `C:\Users\<windows_user_name>\Documents\Metropolis\autosave`
 
-# Release & Publish Instructions
-
-**Latest release is at https://www.npmjs.com/package/metropolis**
-
-Deprecated npm package: https://www.npmjs.com/package/metropolis-core (do NOT USE!!!)
-
-use `gulp dist` to test your package before you release it. If a major release is planned replace `patch` with `minor` or `major` when using `npm version`. Sometimes it's also good to test uninstall `npm uninstall . -g` to ensure a clean uninstall.
-
-**Release Process**
-
-1. `$ gulp dist -m "notes about release"` _if you don't include a -m "commit message" then it won't publish to npm_
-
 # What's in Development (beta)?
 
 Check out [github issues](https://github.com/dahood/metropolis/issues)
@@ -89,3 +77,16 @@ Abstract aspects of source code from a static analysis, source control, codebase
 ### 3DModels & Layouts
 
 This is where all the Model3D libraries are used. All Matrix Transformations and Layouts (e.g. SquaredLayout, MagnitoLayout).
+
+
+# Release & Publish Instructions
+
+**Latest release is at https://www.npmjs.com/package/metropolis**
+
+Deprecated npm package: https://www.npmjs.com/package/metropolis-core (do NOT USE!!!)
+
+use `gulp dist` to test your package before you release it. If a major release is planned replace `patch` with `minor` or `major` when using `npm version`. Sometimes it's also good to test uninstall `npm uninstall . -g` to ensure a clean uninstall.
+
+**Release Process**
+
+1. `$ gulp dist -m "notes about release"` _if you don't include a -m "commit message" then it won't publish to npm_
