@@ -30,21 +30,7 @@ use `gulp dist` to test your package before you release it. If a major release i
 
 # What's in Development (beta)?
 
-* Code Duplicates (using CPD)
-* Easier C# metric collection (using msbuild & metropolis ignore file & fxcop)
-
-## What's On the Horizon for version 1.0?
-* Code Coverage CollectionSteps & InstanceReaders
-  1. dotCover in C#
-  1. Java?
-  1. ECMA Script?
-* Code Violations CollectionSteps & InstanceReaders 
-  1. Java = checkstyle w/ [Google](https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/google_checks.xml),  
-  1. ECMA Script - eslint w/ [AirBnB](https://github.com/airbnb/javascript/tree/master/packages/eslint-config-airbnb)
-  1. C# - FxCop??? 
-* GitLog information - what files are most checked in/modified/merged?
-  1. `git log --pretty=format: --name-only | sort | uniq -c | sort -rg | head -10`
-  1. `git effort`
+Check out [github issues](https://github.com/dahood/metropolis/issues)
 
 # How to Extend Metropolis
 
