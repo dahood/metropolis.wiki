@@ -40,6 +40,17 @@ Follow these steps to import your code into metropolis:
 1. Use camera controls to get the perfect screenshot
 1. Use the code inspector to view individual code files
 
+## Important Locations
+Screenshots: `C:\Users\<windows_user_name>\Documents\Metropolis\screenshots`
+
+Auto-save folder: `C:\Users\<windows_user_name>\Documents\Metropolis\autosave`
+
+Log Files: `C:\Users\<windows_user_name>\AppData\Roaming\npm\node_modules\metropolis\dist\logs`
+
+Metrics Files: `C:\Users\<windows_user_name>\AppData\Roaming\Metropolis\Metrics`
+
+Build Artifacts (msbuild output): `C:\Users\<windows_user_name>\AppData\Roaming\Metropolis\Build`
+
 ## Camera Controls
 
 * To pan up and down HOLD DOWN - CTRL
