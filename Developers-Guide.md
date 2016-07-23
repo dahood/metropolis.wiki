@@ -8,9 +8,13 @@
 ## Important Locations
 Log Files: `C:\Users\<windows_user_name>\AppData\Roaming\npm\node_modules\metropolis\dist\logs`
 
-Metrics Files: `C:\Users\<windows_user_name>\AppData\Roaming\Metropolis`
+Metrics Files: `C:\Users\<windows_user_name>\AppData\Roaming\Metropolis\Metrics`
 
-Build Artifacts (msbuild output): `C:\Users\<windows_user_name>\AppData\Roaming\Metropolis`
+Build Artifacts (msbuild output): `C:\Users\<windows_user_name>\AppData\Roaming\Metropolis\Build`
+
+Screenshots: `C:\Users\<windows_user_name>\Documents\Metropolis\screenshots`
+
+Auto-save folder: `C:\Users\<windows_user_name>\Documents\Metropolis\autosave`
 
 # Release & Publish Instructions
 
