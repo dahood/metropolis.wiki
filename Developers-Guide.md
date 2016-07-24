@@ -90,3 +90,8 @@ use `gulp dist` to test your package before you release it. If a major release i
 **Release Process**
 
 1. `$ gulp dist -m "notes about release"` _if you don't include a -m "commit message" then it won't publish to npm_
+
+
+## Coverity
+
+`cov-build --dir cov-int "C:\Program Files (x86)\MSBuild\14.0\Bin\MSBuild.exe" /t:Rebuild /m /maxcpu`
