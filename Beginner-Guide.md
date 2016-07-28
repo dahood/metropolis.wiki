@@ -57,7 +57,7 @@ While hitting the targets from the above table are acceptable, the real goal is 
 | Metric            | ECMA Script / JavaScript  | Java              | C#               |
 |-------------------|---------------------------|-------------------|------------------|
 | Average Toxicity  |  less than 0.4            | less than 0.6     | less than 0.3    |
-| Code Density      |  less than 70 		| less than 45      | less than 15     |
+| Code Density      |  less than 70 		| less than 45      | less than 12     |
 | Code Duplicates   |  less than 3%             | less than 3%      | less than 3%     |
 | Code Coverage     |  greater than 80%         | greater than 80%  | greater than 80% |
 
