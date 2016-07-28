@@ -43,7 +43,7 @@ People often wonder what good (and bad) software looks like so we have started t
 
 | Metric            | ECMA Script / JavaScript  | Java              | C#               |
 |-------------------|---------------------------|-------------------|------------------|
-| [Average Toxicity](https://github.com/dahood/metropolis/tree/master/src/Metropolis.Api/Analyzers/Toxicity)  |  less than 0.65           | less than 1.0             | less than 0.7     |
+| [Average Toxicity](https://github.com/dahood/metropolis/tree/master/src/Metropolis.Api/Analyzers/Toxicity)  |  less than 0.65           | less than 0.8             | less than 0.6     |
 | Code Density      |  less than 80 		| less than 60      | less than 15     |
 | Code Duplicates   |  less than 5%             | less than 5%      | less than 5%     |
 | Code Coverage     |  greater than 70%         | greater than 70%  | greater than 70% |
@@ -56,7 +56,7 @@ While hitting the targets from the above table are acceptable, the real goal is 
 
 | Metric            | ECMA Script / JavaScript  | Java              | C#               |
 |-------------------|---------------------------|-------------------|------------------|
-| Average Toxicity  |  less than 0.4            | less than 0.8     | less than 0.4    |
+| Average Toxicity  |  less than 0.4            | less than 0.6     | less than 0.3    |
 | Code Density      |  less than 70 		| less than 45      | less than 15     |
 | Code Duplicates   |  less than 3%             | less than 3%      | less than 3%     |
 | Code Coverage     |  greater than 80%         | greater than 80%  | greater than 80% |
