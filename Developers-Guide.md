@@ -95,4 +95,4 @@ use `gulp dist` to test your package before you release it. If a major release i
 ## Coverity
 
 1. `cov-build --dir cov-int "C:\Program Files (x86)\MSBuild\14.0\Bin\MSBuild.exe" /t:Rebuild /m`
-1. `Compress-Archive -Path cov-int -DestinationPath metro.zip`
+1. `Compress-Archive -Path cov-int -DestinationPath dist\metro.zip`
