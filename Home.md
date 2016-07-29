@@ -1,10 +1,7 @@
 # What is Metropolis?
-Metropolis is a code visualization & analysis tool to help gather metrics as well as review them. It projects a 3d- treemap, commonly called a **code city** to help group code into logical units that makes it easy to visually spot where the problems are.
+Metropolis is a code visualization & analysis tool to help gather metrics as well as review them. It projects a 3D treemap, commonly called a **code city** to help group code into logical units that makes it easy to visually spot where the problems are.
 
-Metrobot (aka the wizard) will allow you to input a little bit of information about your codebase (e.g. ECMA 6, src directory, and eslint ignore file) and it will collect all the metrics into the visualizer for you.
-Metrobot continues to learn to read more metrics files and is able to understand more dimensions of code quality (e.g. code duplicates, defects, code violations, code coverage, toxicity, etc). 
-
-The term code city originated with [Richard Wettel](http://wettel.github.io/) smalltalk based visualizer named CodeCity, this project would not have existed without his vision.
+Metrobot (aka the wizard) will allow you to input a information about your codebase (e.g. ECMA 6, source directory, and eslint ignore file) and it will collect all the metrics into the visualizer for you. The term code city originated with [Richard Wettel](http://wettel.github.io/) smalltalk based visualizer named CodeCity, this project would not have existed without his vision.
 
 ## How to Install
 
