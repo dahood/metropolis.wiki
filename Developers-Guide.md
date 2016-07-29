@@ -94,4 +94,4 @@ use `gulp dist` to test your package before you release it. If a major release i
 
 ## Coverity
 
-`cov-build --dir cov-int "C:\Program Files (x86)\MSBuild\14.0\Bin\MSBuild.exe" /t:Rebuild /m /maxcpu`
+`cov-build --dir cov-int "C:\Program Files (x86)\MSBuild\14.0\Bin\MSBuild.exe" /t:Rebuild /m`
