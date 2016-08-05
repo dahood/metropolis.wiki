@@ -1,8 +1,6 @@
 # Welcome to Metropolis
 
-To get started you can follow the **Tip's of the Day** for help on how to use Metropolis to improve your code quality and use the tool itself (you can also disable these tips it at start-up if they get annoying).
-
-If you are new to code analysis it might be helpful to read through the [[Code Analysis Primer]] to get familiar with terms used like toxicity, code duplicates, etc before proceeding with running an analysis of your code.
+If you are new to code analysis it might be helpful to read through the [[Code Analysis Primer]] to get familiar with terms used like average toxicity, absolute toxicity, and code duplicates before proceeding with running an analysis of your code.
 
 ## How To Import Your Code?
 
