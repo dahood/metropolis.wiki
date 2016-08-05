@@ -6,7 +6,7 @@ If you are new to code analysis it might be helpful to read through the [[Code A
 
 ## How To Import Your Code?
 
-![Metropolis Ribbon Menu](images/main-menu)
+![Metropolis Ribbon Menu](images/main-menu.png)
 Follow these steps to import your code into metropolis:
 
 1. Click on the "Import Data and Code Metrics"
