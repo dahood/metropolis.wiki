@@ -50,7 +50,9 @@ If using a scale of 0 to 10 like the [Richter scale for earthquakes](https://en.
 
 This measure records the number of violations toxicity represents across the entire codebase. While the absolute score is hard to compare against different codebases, it helps to give a size of the technical debt that needs to be fixed.
 
-In cases where the score is low relative to another it's easier to see how good or bad two different codebases are. For example if you had a raw score of 1000 and another codebase has a score of 4000 then it's easy to see that fixing the codebase is going to be 4 times more effort.
+In cases where the score is low relative to another it's easier to see how good or bad two different codebases are. For example if you had a raw score of 1000 and another codebase has a score of 4000 then it's easy to see that fixing the codebase with 4000 absolute toxicity is going to be 4 times more effort than the codebase with 1000.
+
+Using absolute toxicity can give one measure of relative toxicity.
 
 ## What are Code Duplicates?
 
