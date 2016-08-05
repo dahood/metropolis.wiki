@@ -24,6 +24,8 @@ This page is only a primer on code analysis. For a more in depth treatment on co
 
 **Average Toxicity** - the average of all the types/files calculated toxicity score
 
+**Absolute Toxicity** - raw toxicity score of all types/files
+
 **Code Coverage** - the % of the code covered by an automated unit or functional test
 
 **Code Duplicates** - the % of duplicate code that exists in the code base
@@ -43,6 +45,12 @@ A lower the code density the better, as it means you are able to evenly distribu
 If your code is hard to extend you might have some toxic, code. We use measures to indicate toxicity based on how much bad code there is in the system from what can be told from static code tools (e.g. cylcomatic complexity, number of methods in a type or file).
 
 If using a scale of 0 to 10 like the [Richter scale for earthquakes](https://en.wikipedia.org/wiki/Richter_magnitude_scale) we get progressively worse and worse conditions in the code. An example of a toxicity of 10 might have methods with 15 parameters, be 1000 lines long and has complex Boolean logic nested within it. A toxicity of 0 would mean essentially clean and easy to extend code. For more information on code health please read Erik Doernenburg's helpful article on [How Toxic is Your Code?](http://erik.doernenburg.com/2008/11/how-toxic-is-your-code/).
+
+## What is Absolute Toxicity?
+
+This measure records the number of violations toxicity represents across the entire codebase. While the absolute score is hard to compare against different codebases, it helps to give a size of the technical debt that needs to be fixed.
+
+In cases where the score is low relative to another it's easier to see how good or bad two different codebases are. For example if you had a raw score of 1000 and another codebase has a score of 4000 then it's easy to see that fixing the codebase is going to be 4 times more effort.
 
 ## What are Code Duplicates?
 
