@@ -5,7 +5,8 @@ To get started you can follow the **Tip's of the Day** for help on how to use Me
 If you are new to code analysis it might be helpful to read through the [[Code Analysis Primer]] to get familiar with terms used like toxicity, code duplicates, etc before proceeding with running an analysis of your code.
 
 ## How To Import Your Code?
-![Metropolis Ribbon Menu](https://raw.githubusercontent.com/dahood/metropolis/master/main-ribbon.png)
+
+![Metropolis Ribbon Menu](images/main-menu)
 Follow these steps to import your code into metropolis:
 
 1. Click on the "Import Data and Code Metrics"
@@ -13,6 +14,12 @@ Follow these steps to import your code into metropolis:
 1. Click "Run Analysis"
 1. Use camera controls to get the perfect screenshot
 1. Use the code inspector to view individual code files
+
+**Re-running your code**
+
+You can refresh or rerun your visualization based on the same settings you used last time (so long as your source code is in the same place). Just click **Re-run Metrics** and wait for your analysis to be completed.
+
+By default Metropolis will auto-save your last run and save it in your user's save folder so you can compare it to previous points in time.
 
 ## Important Locations
 Screenshots: `C:\Users\<windows_user_name>\Documents\Metropolis\screenshots`
