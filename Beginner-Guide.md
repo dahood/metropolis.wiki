@@ -17,7 +17,7 @@ Follow these steps to import your code into metropolis:
 
 **Re-running your code**
 
-You can refresh or rerun your visualization based on the same settings you used last time (so long as your source code is in the same place). Just click **Re-run Metrics** and wait for your analysis to be completed.
+You can refresh or rerun your visualization based on the same settings you used last time (so long as your source code is in the same place). Just click **Re-run Project Metrics** and wait for your analysis to be completed.
 
 By default Metropolis will auto-save your last run and save it in your user's save folder so you can compare it to previous points in time.
 
