@@ -18,7 +18,7 @@ Currently, Metropolis only support Windows sorry no [WPF on Mono yet](http://www
 
 
 ## How Do I Get Started?
-After installing please read the [[Beginner-Guide]] or follow the Tip's of the Day tool in order to import your code and visualize it.
+After installing please read the [Beginner-Guide](https://dahood.io/metropolis-user-guide/) or follow the Tip's of the Day tool in order to import your code and visualize it.
 
 ## Example - Hibernate
 <p align="center"><img alt="Cityscape of Hibernate" src="https://raw.githubusercontent.com/dahood/metropolis/master/example-metropolis.png"/></p>
